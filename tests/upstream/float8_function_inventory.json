@@ -1,0 +1,2477 @@
+{
+  "format": 1,
+  "source": "src/test/regress/sql/float8.sql",
+  "source_sha256": "23d1b5a8b26a24c282c8f26c076ed4ef19ac2538fefa8f184ad2784e84aeea2e",
+  "expected_sha256": "08e9bf36f99413d3c86541bacf552ad4d867e34ad61a68a885da0eac5836a5e1",
+  "statement_count": 184,
+  "display_count": 0,
+  "copy_data_count": 0,
+  "expected_echo_matches": 184,
+  "expected_error_lines": 45,
+  "scope": "Full lexical statement inventory, including E/U&/dollar literals and changes to standard_conforming_strings. Feature indicators are triage, not support claims. Expected errors follow the pinned echo; null means no echo association. Complete logical script contract with recorded adaptations in whole_scripts.json.",
+  "statements": [
+    {
+      "unit": 1,
+      "kind": "sql",
+      "first_line": 10,
+      "last_line": 10,
+      "sql_sha256": "10910a30da7266f29a9ebf61618c2418cf87c4189bdd20b5e0d9771ddc59c921",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 2,
+      "kind": "sql",
+      "first_line": 12,
+      "last_line": 12,
+      "sql_sha256": "99f19855b168e837654a76be82c4cd7a44daf76defa25b05ca90b049aa89f304",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_12"
+      ]
+    },
+    {
+      "unit": 3,
+      "kind": "sql",
+      "first_line": 13,
+      "last_line": 13,
+      "sql_sha256": "f004a19a10e919e0599b5a021c18b50f07e36718756c8b8a2c7f1c6806a624b0",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_13"
+      ]
+    },
+    {
+      "unit": 4,
+      "kind": "sql",
+      "first_line": 14,
+      "last_line": 14,
+      "sql_sha256": "95262dd1f727b9ceb5d3626f327654c7a99f6e2a7d89c87e77d72c1ca2b5812e",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_14"
+      ]
+    },
+    {
+      "unit": 5,
+      "kind": "sql",
+      "first_line": 15,
+      "last_line": 15,
+      "sql_sha256": "bcb0144c4a9022b094bfa7cb98c2ba6ed1e59e7abd692c43d03eaaf58f17980e",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_15"
+      ]
+    },
+    {
+      "unit": 6,
+      "kind": "sql",
+      "first_line": 16,
+      "last_line": 16,
+      "sql_sha256": "970519ce35d06ffa002f1c6ee890851f766596f0008de0ff53a0c607a1e016b5",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_16"
+      ]
+    },
+    {
+      "unit": 7,
+      "kind": "sql",
+      "first_line": 19,
+      "last_line": 19,
+      "sql_sha256": "cd3a00041d0febb22f5bfa10c0576593c4a586337c660ab8dcdc65725cf0d8ad",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"10e400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_19"
+      ]
+    },
+    {
+      "unit": 8,
+      "kind": "sql",
+      "first_line": 20,
+      "last_line": 20,
+      "sql_sha256": "cc22cb0b430a5831b19347df293f9f24d9f7629288d5b3671e32d7bf63445234",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"-10e400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_20"
+      ]
+    },
+    {
+      "unit": 9,
+      "kind": "sql",
+      "first_line": 21,
+      "last_line": 21,
+      "sql_sha256": "f920f08dc931e24aa3fa5ee2f5797bd3dcb738643a30fd90b7d9b8be757fe773",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"10e-400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_21"
+      ]
+    },
+    {
+      "unit": 10,
+      "kind": "sql",
+      "first_line": 22,
+      "last_line": 22,
+      "sql_sha256": "2a7e1a23a26882f9c7e276be3c70d9701ace666b25b984ab7abe810343869e77",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"-10e-400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_22"
+      ]
+    },
+    {
+      "unit": 11,
+      "kind": "sql",
+      "first_line": 25,
+      "last_line": 25,
+      "sql_sha256": "d57fdb795509393a886ddf4ecc20b0b12c445550312d56a8878c74305a5ad248",
+      "feature_indicators": [
+        "binary_io_extension"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 12,
+      "kind": "sql",
+      "first_line": 28,
+      "last_line": 28,
+      "sql_sha256": "e6658398ba61b85e1e87d077657c394597d1b3381a725fa2680393a5a4d352c9",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_28"
+      ]
+    },
+    {
+      "unit": 13,
+      "kind": "sql",
+      "first_line": 29,
+      "last_line": 29,
+      "sql_sha256": "62c2ff8d6ec9c959f1b335f7a53966d25e5acd80f37532ef56d0586df9be49ba",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"     \""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_29"
+      ]
+    },
+    {
+      "unit": 14,
+      "kind": "sql",
+      "first_line": 30,
+      "last_line": 30,
+      "sql_sha256": "5953ba7cfd65b6fc793775fd06712c0d8f183f8498e2cb2c4f2702d197901cb4",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"xyz\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_30"
+      ]
+    },
+    {
+      "unit": 15,
+      "kind": "sql",
+      "first_line": 31,
+      "last_line": 31,
+      "sql_sha256": "6a524d9dbb3c38aca0acf113c8aaa772a19007afebe091b4291b7add6b6f223f",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"5.0.0\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_31"
+      ]
+    },
+    {
+      "unit": 16,
+      "kind": "sql",
+      "first_line": 32,
+      "last_line": 32,
+      "sql_sha256": "c3829783d354caddf24a80b98332048be88e851f47d447c4b3f135899dff1532",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"5 . 0\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_32"
+      ]
+    },
+    {
+      "unit": 17,
+      "kind": "sql",
+      "first_line": 33,
+      "last_line": 33,
+      "sql_sha256": "7421f726ab3552aa0651beec7819d13cbe3886993518e19be2bfd3f1cb2f5c91",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"5.   0\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_33"
+      ]
+    },
+    {
+      "unit": 18,
+      "kind": "sql",
+      "first_line": 34,
+      "last_line": 34,
+      "sql_sha256": "1c9c8899a4e11f83244dde1dcec85c2bfb8b9ada1034224e6c91fe063517e65e",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"    - 3\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_34"
+      ]
+    },
+    {
+      "unit": 19,
+      "kind": "sql",
+      "first_line": 35,
+      "last_line": 35,
+      "sql_sha256": "d4cb6b2d3416ca3a4da7f3a8b9466f633ac3de6c1dbe0f0e50ce2513c7a7dce2",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"123           5\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_35"
+      ]
+    },
+    {
+      "unit": 20,
+      "kind": "sql",
+      "first_line": 38,
+      "last_line": 38,
+      "sql_sha256": "b06129292c4160ac391617df094ff9019fb4768ed6f2a02cfccb4f69c473b479",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 21,
+      "kind": "sql",
+      "first_line": 39,
+      "last_line": 39,
+      "sql_sha256": "72ff710b71099d3de440646cdce109c45c586ff9dc2a0c9fd22e7706e53ae96b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 22,
+      "kind": "sql",
+      "first_line": 40,
+      "last_line": 40,
+      "sql_sha256": "d3c92d49a60eaf86364421776ac915ddf0478294687ca3091e7f601bbe4bbcc0",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 23,
+      "kind": "sql",
+      "first_line": 41,
+      "last_line": 41,
+      "sql_sha256": "aeebf7836e60ad27b362b760c4da4f52b6ba7dcfa4717146367b35bf27c4800c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 24,
+      "kind": "sql",
+      "first_line": 44,
+      "last_line": 44,
+      "sql_sha256": "2ec360e5f5d414199e4d7d6bb2e93b9bc35778ac561e3b43c9fc6280b677a0da",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_44"
+      ]
+    },
+    {
+      "unit": 25,
+      "kind": "sql",
+      "first_line": 45,
+      "last_line": 45,
+      "sql_sha256": "28660061bb5d724417296f2bee4931ed6131990e57f18431fec3039611c3c00b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_45"
+      ]
+    },
+    {
+      "unit": 26,
+      "kind": "sql",
+      "first_line": 46,
+      "last_line": 46,
+      "sql_sha256": "f8d8a7b50c04877f2e0046abd79d86282e6708f078b354f73625821263aa47a8",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_46"
+      ]
+    },
+    {
+      "unit": 27,
+      "kind": "sql",
+      "first_line": 47,
+      "last_line": 47,
+      "sql_sha256": "0d2d87a11922847f974c42edee4dc9d886d40d00bfc2b3f3aaec2119aa0c2082",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_47"
+      ]
+    },
+    {
+      "unit": 28,
+      "kind": "sql",
+      "first_line": 48,
+      "last_line": 48,
+      "sql_sha256": "90c1d969f595e72ba319eec6c95c7f1381c1c5dc22a6a9dc2965abb5ef6a7da9",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_48"
+      ]
+    },
+    {
+      "unit": 29,
+      "kind": "sql",
+      "first_line": 50,
+      "last_line": 50,
+      "sql_sha256": "de74413e53355bfa841e42e241d1cf368b3f7c9567c144b9dfafe89ab9d70553",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"N A N\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_50"
+      ]
+    },
+    {
+      "unit": 30,
+      "kind": "sql",
+      "first_line": 51,
+      "last_line": 51,
+      "sql_sha256": "c593b45cfe177d6077ef7ffc545189324c8ffbea919dd723e638e01dfa64b2b3",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \"NaN x\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_51"
+      ]
+    },
+    {
+      "unit": 31,
+      "kind": "sql",
+      "first_line": 52,
+      "last_line": 52,
+      "sql_sha256": "7a254ada72af4b5632cd4a5035ad0dc108b4e556b21719ad6b9efea284260103",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type double precision: \" INFINITY    x\""
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_52"
+      ]
+    },
+    {
+      "unit": 32,
+      "kind": "sql",
+      "first_line": 54,
+      "last_line": 54,
+      "sql_sha256": "43f93127231ee78e29a135b4605dedae73208712586679bea1ec9c6e111be014",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_54"
+      ]
+    },
+    {
+      "unit": 33,
+      "kind": "sql",
+      "first_line": 55,
+      "last_line": 55,
+      "sql_sha256": "c76ac9d507364c8ec079f6d80d18ad59b0e971c9e85bd814fdba6dcdc47fad21",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_55"
+      ]
+    },
+    {
+      "unit": 34,
+      "kind": "sql",
+      "first_line": 56,
+      "last_line": 56,
+      "sql_sha256": "806cb8689ec43d752e5fa88a1af9b29469852a8ebb970d3f53899831d60be82e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_56"
+      ]
+    },
+    {
+      "unit": 35,
+      "kind": "sql",
+      "first_line": 57,
+      "last_line": 57,
+      "sql_sha256": "91c2f0e102a949085afc544d74b8c0f16d46c06e471cc0f344919e9d6aea2c98",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_57"
+      ]
+    },
+    {
+      "unit": 36,
+      "kind": "sql",
+      "first_line": 58,
+      "last_line": 58,
+      "sql_sha256": "282baf9292834d29efaa5cee54ebe884938a47e23934d21c7291534762c61e4b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_58"
+      ]
+    },
+    {
+      "unit": 37,
+      "kind": "sql",
+      "first_line": 59,
+      "last_line": 59,
+      "sql_sha256": "ea96cc25d12500a1b6dbb2640ce10083370040f8e3b7c762c250f86e3f6489ee",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 38,
+      "kind": "sql",
+      "first_line": 61,
+      "last_line": 61,
+      "sql_sha256": "0371e02c55070ec1770cee2f88abffd629eea3d3bc59b630360c74beceae5ca3",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_61"
+      ]
+    },
+    {
+      "unit": 39,
+      "kind": "sql",
+      "first_line": 63,
+      "last_line": 63,
+      "sql_sha256": "3f53a533d05d3583a33c0f354870fdc7b9ed3211bd9f98dc9630676548375ff9",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_63"
+      ]
+    },
+    {
+      "unit": 40,
+      "kind": "sql",
+      "first_line": 65,
+      "last_line": 65,
+      "sql_sha256": "c2311b62f727dfffca5b31958e7f9ea687cbc5ca90c91ae18eb62b03612b32c5",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_65"
+      ]
+    },
+    {
+      "unit": 41,
+      "kind": "sql",
+      "first_line": 67,
+      "last_line": 67,
+      "sql_sha256": "3e775abee1abe795fc84474bcc55e32855fdbfdffb84243ca44a1218aff6c7d7",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_67"
+      ]
+    },
+    {
+      "unit": 42,
+      "kind": "sql",
+      "first_line": 69,
+      "last_line": 69,
+      "sql_sha256": "1fe1211ead1cda73be33c613bc3e8358d4814079cff850335407e77f0f87d9cf",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_69"
+      ]
+    },
+    {
+      "unit": 43,
+      "kind": "sql",
+      "first_line": 71,
+      "last_line": 71,
+      "sql_sha256": "81cf139997683769a30a37a1bbb7b8b128c859a4d58653ab86e26f5d3b04f76c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_71"
+      ]
+    },
+    {
+      "unit": 44,
+      "kind": "sql",
+      "first_line": 73,
+      "last_line": 73,
+      "sql_sha256": "38e3f3f0d86efe4c8c7970669bfc3a3ce28ef35504ff398d0e3a0b5f8381602e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_73"
+      ]
+    },
+    {
+      "unit": 45,
+      "kind": "sql",
+      "first_line": 75,
+      "last_line": 77,
+      "sql_sha256": "92ad3999e59757af018f95dd3126a87db4265457b41fec22f2deecda8bbae47c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_75"
+      ]
+    },
+    {
+      "unit": 46,
+      "kind": "sql",
+      "first_line": 79,
+      "last_line": 81,
+      "sql_sha256": "bcbe2a6b5ec61383374998e3fa1186557cd6f5c485683c00f726b0f8b7e57b5e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_79"
+      ]
+    },
+    {
+      "unit": 47,
+      "kind": "sql",
+      "first_line": 83,
+      "last_line": 85,
+      "sql_sha256": "559ff8a949640d38b5e6b8f72eafcac647d35fe5f54eb9298c8c07162e4761bc",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_83"
+      ]
+    },
+    {
+      "unit": 48,
+      "kind": "sql",
+      "first_line": 87,
+      "last_line": 89,
+      "sql_sha256": "1850c787876297f2b49fd5acbaee1f18bfb1cc348781c34266c85e3553dd3678",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_87"
+      ]
+    },
+    {
+      "unit": 49,
+      "kind": "sql",
+      "first_line": 91,
+      "last_line": 92,
+      "sql_sha256": "35ea99849947873458fbdf0d0cba90c1adf475d4817a79dc115e550799eb44ce",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 50,
+      "kind": "sql",
+      "first_line": 95,
+      "last_line": 96,
+      "sql_sha256": "f8d45ce0ddebc138eeb3ae82a352278000fc70729d1c324821c1eea0ad27e131",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 51,
+      "kind": "sql",
+      "first_line": 99,
+      "last_line": 100,
+      "sql_sha256": "9952f420e52643a7e9b7d4aebb79849b3ecb54edfe8404d2f9f87e4c0baa10c5",
+      "feature_indicators": [],
+      "editing_functions": [
+        "trunc"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_numeric_functions_99"
+      ]
+    },
+    {
+      "unit": 52,
+      "kind": "sql",
+      "first_line": 103,
+      "last_line": 104,
+      "sql_sha256": "69f4766e44b1107525a30fec9840706a5ed0b3f329646c206b8164d768343ef0",
+      "feature_indicators": [],
+      "editing_functions": [
+        "round"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_source_103"
+      ]
+    },
+    {
+      "unit": 53,
+      "kind": "sql",
+      "first_line": 107,
+      "last_line": 107,
+      "sql_sha256": "6b4f5dd1ec74f60fc121d79722e86cea45a22f691a0c2e1daab674dd6a180ee7",
+      "feature_indicators": [],
+      "editing_functions": [
+        "ceil"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_numeric_functions_107"
+      ]
+    },
+    {
+      "unit": 54,
+      "kind": "sql",
+      "first_line": 108,
+      "last_line": 108,
+      "sql_sha256": "5542ca78144126154bf28c582e60fd3516ef42937454b378d338056f9ff43ddf",
+      "feature_indicators": [],
+      "editing_functions": [
+        "ceiling"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_numeric_functions_108"
+      ]
+    },
+    {
+      "unit": 55,
+      "kind": "sql",
+      "first_line": 111,
+      "last_line": 111,
+      "sql_sha256": "538687564d02f4eac5fab24aee214a7a2172c759604eb89cfea2f6824bfb3247",
+      "feature_indicators": [],
+      "editing_functions": [
+        "floor"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_numeric_functions_111"
+      ]
+    },
+    {
+      "unit": 56,
+      "kind": "sql",
+      "first_line": 114,
+      "last_line": 114,
+      "sql_sha256": "841c3712a5cf5aa382d45d93a4c02309985b4820dad62b4fea13babbdb0aa617",
+      "feature_indicators": [],
+      "editing_functions": [
+        "sign"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "float8_numeric_functions_114"
+      ]
+    },
+    {
+      "unit": 57,
+      "kind": "sql",
+      "first_line": 117,
+      "last_line": 117,
+      "sql_sha256": "551310e23369ba2aa253a474b2103231ab913da653f1178138e256f7c5765c38",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 58,
+      "kind": "sql",
+      "first_line": 120,
+      "last_line": 120,
+      "sql_sha256": "8f52f02eb7572580513c960684f8a34d72315a22eb8068787c07c67ed573156c",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "root_float8_line_120"
+      ]
+    },
+    {
+      "unit": 59,
+      "kind": "sql",
+      "first_line": 122,
+      "last_line": 122,
+      "sql_sha256": "3d28f69ba456ca92e8b76f772127997579a7662caee5ece770d6f59baffaae97",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "root_float8_line_122"
+      ]
+    },
+    {
+      "unit": 60,
+      "kind": "sql",
+      "first_line": 124,
+      "last_line": 126,
+      "sql_sha256": "6dade2c5b58c4aee73cc5d78b9def98db2c33868c674013703df13af81124230",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 61,
+      "kind": "sql",
+      "first_line": 129,
+      "last_line": 129,
+      "sql_sha256": "0bc3963e0444df60fd4e3133675b1a75c21e013b0d4ede27010946206cf762aa",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 62,
+      "kind": "sql",
+      "first_line": 130,
+      "last_line": 130,
+      "sql_sha256": "5a1c5a94dcb6710022dceef1de01cdbd3dffd88e750708bfd4cfc5fa9c676a55",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 63,
+      "kind": "sql",
+      "first_line": 131,
+      "last_line": 131,
+      "sql_sha256": "8158e207bf2deacfc279bc054439245bf163c457f6c96d6fad724c71ad1eb1fa",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 64,
+      "kind": "sql",
+      "first_line": 132,
+      "last_line": 132,
+      "sql_sha256": "09ca5512315593ff7c58ce65542743fc7765402e90b73520773110ab861dedcc",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 65,
+      "kind": "sql",
+      "first_line": 133,
+      "last_line": 133,
+      "sql_sha256": "cf6933b208228c797e63d11c04afdb24f49236f2ce38c2e1de165139ac45ca5b",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 66,
+      "kind": "sql",
+      "first_line": 134,
+      "last_line": 134,
+      "sql_sha256": "36c6af0a9ff68b09631c0f15869873505ce12ec76670b26d809f074a58736068",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 67,
+      "kind": "sql",
+      "first_line": 135,
+      "last_line": 135,
+      "sql_sha256": "2d90db2756bc4c2e1e36a17a09d8817cd142dd3264af8040ccd06e870be8cac6",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 68,
+      "kind": "sql",
+      "first_line": 136,
+      "last_line": 136,
+      "sql_sha256": "cde6b5ff31397d210961aae69ef25fe75def52a3ca3b13eccd1031da922bd2df",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 69,
+      "kind": "sql",
+      "first_line": 137,
+      "last_line": 137,
+      "sql_sha256": "dc6809b0f7ff70f6b05b13b4362755699395acb3027eee45eb66cd1aa50f4d61",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 70,
+      "kind": "sql",
+      "first_line": 138,
+      "last_line": 138,
+      "sql_sha256": "2b81f6006d02902d2a1dce708e442a25fd1213e88946c32f87bdce90cb310810",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 71,
+      "kind": "sql",
+      "first_line": 139,
+      "last_line": 139,
+      "sql_sha256": "a7aa847283fce0ed5db2124e13fd0c10b29b5fabaf82878f7800df8cd5afe0e2",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  zero raised to a negative power is undefined"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 72,
+      "kind": "sql",
+      "first_line": 140,
+      "last_line": 140,
+      "sql_sha256": "884803524a3bae5f3675d1d59c119f7344280a5ed991bda44d2329cc1c9a7a4b",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 73,
+      "kind": "sql",
+      "first_line": 141,
+      "last_line": 141,
+      "sql_sha256": "d702cee7d8be3c65c051424b2a05e1fc588976cea45a4c021bef44d78f363660",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 74,
+      "kind": "sql",
+      "first_line": 142,
+      "last_line": 142,
+      "sql_sha256": "e33842a10d3b39fcba86de10f895ae7206c460d2e13816eec8eb623d168bf590",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 75,
+      "kind": "sql",
+      "first_line": 143,
+      "last_line": 143,
+      "sql_sha256": "d1d02f4e903e94298fbc14c8a6b7a34affeef12e8a51633d916658818a972a76",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 76,
+      "kind": "sql",
+      "first_line": 144,
+      "last_line": 144,
+      "sql_sha256": "a7d8fb09eef2d990ecd58be79cf2648d449e3230f33c6f59c256b769bc633ee0",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 77,
+      "kind": "sql",
+      "first_line": 145,
+      "last_line": 145,
+      "sql_sha256": "bb84de43c50ab517c5e925856c53ef61377d2c6584b78edce19f810464a69518",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 78,
+      "kind": "sql",
+      "first_line": 146,
+      "last_line": 146,
+      "sql_sha256": "c898a54e382296b4ceced4a2c11480f88610f55278d2190b147c14e0da4d65d9",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 79,
+      "kind": "sql",
+      "first_line": 147,
+      "last_line": 147,
+      "sql_sha256": "7a57740e0520e3f7043a5e3568a8603fe0b1bf3ca128e4d54035f5bb34a5ff5b",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 80,
+      "kind": "sql",
+      "first_line": 148,
+      "last_line": 148,
+      "sql_sha256": "cc874cfe318d97c4281badb8efa2bb2a50518392e77ee9dc90e32352e7568be0",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 81,
+      "kind": "sql",
+      "first_line": 149,
+      "last_line": 149,
+      "sql_sha256": "cd710a63629d595bb659246b3e93e1d81ce5c05a3d58b4ae50f7e1f673441198",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 82,
+      "kind": "sql",
+      "first_line": 150,
+      "last_line": 150,
+      "sql_sha256": "c654d813c5113134d625dd376791f916ec3cdf4a7e704239d502c51f1cb0f4dc",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 83,
+      "kind": "sql",
+      "first_line": 151,
+      "last_line": 151,
+      "sql_sha256": "a2210534f59f43c7e21f5576b808b2f5c94386dd0aba55ed3665138622e0d9d9",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 84,
+      "kind": "sql",
+      "first_line": 152,
+      "last_line": 152,
+      "sql_sha256": "50f0d9909c178b9e79858ba1a18823843ef71bae2a3f96bbd1ddc8794586aaca",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 85,
+      "kind": "sql",
+      "first_line": 153,
+      "last_line": 153,
+      "sql_sha256": "4d2f0f8037cbf24373a33e3c6b5ce1a0c0be286ffd1e262e44b0ef9fb18c3235",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 86,
+      "kind": "sql",
+      "first_line": 154,
+      "last_line": 154,
+      "sql_sha256": "9b5c4efb0b82c857ec7565c61fc565bd436fd8925be91b4fff257933aefc1046",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 87,
+      "kind": "sql",
+      "first_line": 155,
+      "last_line": 155,
+      "sql_sha256": "5e514f832998f7537f65b322c94c76d6cbdcbccb2eaf5246c674c74249fbbd31",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 88,
+      "kind": "sql",
+      "first_line": 158,
+      "last_line": 158,
+      "sql_sha256": "30840eee61d9bbfed6ede925fe06b90fa3604bd966d3c72e13aab46c93d2ec08",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 89,
+      "kind": "sql",
+      "first_line": 159,
+      "last_line": 159,
+      "sql_sha256": "1a391ab9b9bb9b9ca13615a9dff6f045e91f5b91963888ff2df4c3ace428c357",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 90,
+      "kind": "sql",
+      "first_line": 160,
+      "last_line": 160,
+      "sql_sha256": "4940bb536ea9a13b8ff009e4d7ce036f3e91143d31e8bfe14446f39dd6b55504",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 91,
+      "kind": "sql",
+      "first_line": 161,
+      "last_line": 161,
+      "sql_sha256": "7fb64439532a7d8023c4581d8178cf9a8b1476c0890e3eb0cc77aa7a9deccfe4",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 92,
+      "kind": "sql",
+      "first_line": 162,
+      "last_line": 162,
+      "sql_sha256": "53faeff4a6ca6f2ceb2514e8cdfa5870e3804fec60b12b345b8cfc7ada96e9dd",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  a negative number raised to a non-integer power yields a complex result"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 93,
+      "kind": "sql",
+      "first_line": 163,
+      "last_line": 163,
+      "sql_sha256": "65ee101834ff44374c680982124d2ecfe6659bee39b16ee0ce9203d42b9c81bf",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 94,
+      "kind": "sql",
+      "first_line": 164,
+      "last_line": 164,
+      "sql_sha256": "4d7bd147f88566b67b6dcb18423be78cd8a7217fbffa74f55fcb5c4a54536626",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 95,
+      "kind": "sql",
+      "first_line": 167,
+      "last_line": 169,
+      "sql_sha256": "5ca39a182930abfbbe8b305256447bb7faebdddedfcc9fc9f2d99373b6eeaafb",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 96,
+      "kind": "sql",
+      "first_line": 172,
+      "last_line": 172,
+      "sql_sha256": "561e2a78abbf53095acf55bb88fb2b68750990fbc5ac7354fe9879029d293d59",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 97,
+      "kind": "sql",
+      "first_line": 175,
+      "last_line": 175,
+      "sql_sha256": "e3d59761b8d00ecaf7404201fa1315b9bb6fb3a023f6ad7fb632851a9e5270d4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "root_float8_line_175"
+      ]
+    },
+    {
+      "unit": 98,
+      "kind": "sql",
+      "first_line": 177,
+      "last_line": 177,
+      "sql_sha256": "345405a200147845dc6e42a5240092ffdf6838398c2b242cf0f7b59ffe58a924",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 99,
+      "kind": "sql",
+      "first_line": 180,
+      "last_line": 180,
+      "sql_sha256": "3a6bd39ea5a067ac6de582e6fee78b7d599ec966ca29a191a9233c04d5ffcaf6",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 100,
+      "kind": "sql",
+      "first_line": 182,
+      "last_line": 184,
+      "sql_sha256": "4e0f4129e65b0f80fa472fc26e90160f5cc6693a952e6f1a7d0f75767af48ccd",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 101,
+      "kind": "sql",
+      "first_line": 186,
+      "last_line": 186,
+      "sql_sha256": "e3839234cbcedfa85952d3ac3beba2cb737250cad86979353e37381387f28f70",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 102,
+      "kind": "sql",
+      "first_line": 188,
+      "last_line": 188,
+      "sql_sha256": "4c28d87648ddec3a99894fc964e525402370af8b76e3a4a8979c8b1dc4f90a41",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 103,
+      "kind": "sql",
+      "first_line": 190,
+      "last_line": 190,
+      "sql_sha256": "984ff62fdeefe33573390c5043b2d69d89213cfdd83705430c1a65bfc7ad3776",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 104,
+      "kind": "sql",
+      "first_line": 192,
+      "last_line": 192,
+      "sql_sha256": "fc35c6d6debb00a27b1bf88e0573e7e7918c972e3dddc383a4aca09f3e877ff2",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  cannot take logarithm of zero"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 105,
+      "kind": "sql",
+      "first_line": 194,
+      "last_line": 194,
+      "sql_sha256": "b88d5825ad5e8c7152fd41e8d9560cef181808ac005e22b7879b40d9520b3247",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  cannot take logarithm of a negative number"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 106,
+      "kind": "sql",
+      "first_line": 196,
+      "last_line": 196,
+      "sql_sha256": "e2205589a9d9cd99625df3e9358de610a5865062ea82b7514b513ef64b479147",
+      "feature_indicators": [
+        "numeric_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: underflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 107,
+      "kind": "sql",
+      "first_line": 198,
+      "last_line": 198,
+      "sql_sha256": "6480306bf0fc572055c9e484bd9c1e618c1c0fefbfdac7c13e2aa5f16bf6b18b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  division by zero"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 108,
+      "kind": "sql",
+      "first_line": 200,
+      "last_line": 200,
+      "sql_sha256": "2561f8c71bcc074ce6e2878ffab3ebbff3e391e7ce4867a9c5ab5d530dd112d8",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 109,
+      "kind": "sql",
+      "first_line": 205,
+      "last_line": 205,
+      "sql_sha256": "f0db1ed854d0876c0aab9f3863b82adf877af3babb68e4ee0564c1940d659c01",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 110,
+      "kind": "sql",
+      "first_line": 206,
+      "last_line": 206,
+      "sql_sha256": "3a5e0428ab1efd6431635d598e6276bbaf6150692c891cafd87bc2553d388320",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 111,
+      "kind": "sql",
+      "first_line": 207,
+      "last_line": 207,
+      "sql_sha256": "dd5f9652de99b1c41f250f1b08bd3a20a63800aa28a19095ce9c318ac2f1d9b8",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 112,
+      "kind": "sql",
+      "first_line": 208,
+      "last_line": 208,
+      "sql_sha256": "8ec7a606ca24e3eb0b16434e64adca2e2fff21d5c8e0c0bc415df2919d208bef",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 113,
+      "kind": "sql",
+      "first_line": 209,
+      "last_line": 209,
+      "sql_sha256": "6363aa0a8197fc7be085df5a75d3d909f578735b8dee8f959df37b50a2943d58",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 114,
+      "kind": "sql",
+      "first_line": 210,
+      "last_line": 210,
+      "sql_sha256": "35678562f4078c1ff14c0c99e5eb80bcf34dd24a0d5e1317cfab0e755fccfb8c",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 115,
+      "kind": "sql",
+      "first_line": 212,
+      "last_line": 212,
+      "sql_sha256": "83f3de18eb0e63b8da1f3c3b2c42a8e4ce7f701596a60bb32657d13422959245",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 116,
+      "kind": "sql",
+      "first_line": 213,
+      "last_line": 213,
+      "sql_sha256": "7c2c95e1886568bc036b1273cab186ddec6e51c7d932418ca0f8ddd9213bd498",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 117,
+      "kind": "sql",
+      "first_line": 214,
+      "last_line": 214,
+      "sql_sha256": "52904008542290d53bf32b552da810a43df27912c8b5251a73a053e132aae27b",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 118,
+      "kind": "sql",
+      "first_line": 215,
+      "last_line": 215,
+      "sql_sha256": "588474bec20f979f0c92e5ff727179a2ea06df5b172d1d8e4ed9ec043cf23e28",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 119,
+      "kind": "sql",
+      "first_line": 216,
+      "last_line": 216,
+      "sql_sha256": "3a77c8c2257b648eaa53f30cc7b042662357bde14c38eb9d5bf87d522224c196",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 120,
+      "kind": "sql",
+      "first_line": 217,
+      "last_line": 217,
+      "sql_sha256": "a356c43942bb5b0a287f85ac842f3385f9222cc37bc6258833360ed6567ad144",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 121,
+      "kind": "sql",
+      "first_line": 218,
+      "last_line": 218,
+      "sql_sha256": "8d63bd1b25888e5377dbc010c82c770705c77e9678872c2cc6f49471d8129942",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 122,
+      "kind": "sql",
+      "first_line": 219,
+      "last_line": 219,
+      "sql_sha256": "aa9efa46046c501409d0cfceb06f49f43b0815785c98d53f9514e11395a6afa0",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 123,
+      "kind": "sql",
+      "first_line": 220,
+      "last_line": 220,
+      "sql_sha256": "8046dd98cbeedb64ddeb9877bf5ac60a0cfb02a42078d1189d4686cb97ee4133",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 124,
+      "kind": "sql",
+      "first_line": 221,
+      "last_line": 221,
+      "sql_sha256": "2a38056fe0789ec4b7803980bb0e74ac2f6fe96080654732870d839663fa2d99",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 125,
+      "kind": "sql",
+      "first_line": 222,
+      "last_line": 222,
+      "sql_sha256": "0d98f76ee8ad5aab945bc460993f36ab34639376a33f4e3ee36139999209a75a",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 126,
+      "kind": "sql",
+      "first_line": 223,
+      "last_line": 223,
+      "sql_sha256": "e4fe5bb03d483c9aded6f5debbe3a799439943f2f6ba52da15f851fc4efa73ae",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 127,
+      "kind": "sql",
+      "first_line": 226,
+      "last_line": 226,
+      "sql_sha256": "868e84f191b576c2a990d307ec970cda1297a7d931a5b9800cc049f06f426345",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  input is out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 128,
+      "kind": "sql",
+      "first_line": 227,
+      "last_line": 227,
+      "sql_sha256": "df3a765b7e12177ef3a51209584f1a54aa53ca5aefd7feb4ede6afa4a8b7013f",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 129,
+      "kind": "sql",
+      "first_line": 228,
+      "last_line": 228,
+      "sql_sha256": "21511f559a14bc5aa244deadca5c8fd633d8f4944227693956a9a4baefe09aac",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  input is out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 130,
+      "kind": "sql",
+      "first_line": 229,
+      "last_line": 229,
+      "sql_sha256": "9bb6e4a50713ee52c23fe82413b00a0d49fc7ae3154bc7693f83164554360e9d",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  input is out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 131,
+      "kind": "sql",
+      "first_line": 230,
+      "last_line": 230,
+      "sql_sha256": "9608be881677d7d67d7f2a031a8814edf1310c284f29b1b3fb4075705ec485af",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 132,
+      "kind": "sql",
+      "first_line": 235,
+      "last_line": 235,
+      "sql_sha256": "1183d1586832ff2e355d56ca2741736987ade29371137960a1b5c86d70a25357",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 133,
+      "kind": "sql",
+      "first_line": 236,
+      "last_line": 244,
+      "sql_sha256": "7dea2b84e86e9f25c73a728ccbe01e97749a3faab60a82dfcbbc25048c676247",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 134,
+      "kind": "sql",
+      "first_line": 246,
+      "last_line": 246,
+      "sql_sha256": "7855f41d1f7293f6253281132584cf38cff483723702da3f35aff0313d393216",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 135,
+      "kind": "sql",
+      "first_line": 251,
+      "last_line": 251,
+      "sql_sha256": "b7ea31fafb2a402803f0f6fd360660a3c80ac87484f92566563cc180aa650ff1",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 136,
+      "kind": "sql",
+      "first_line": 252,
+      "last_line": 256,
+      "sql_sha256": "f4eec22570ca7a18ecc94c8e632301ead41c898dbcd0c4b6470bb6cc2c68a946",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 137,
+      "kind": "sql",
+      "first_line": 258,
+      "last_line": 258,
+      "sql_sha256": "cd429cbfa8627216c5118f1fcca1a3a78fc2fead3e95b43bda30f80fb8e119a8",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 138,
+      "kind": "sql",
+      "first_line": 259,
+      "last_line": 259,
+      "sql_sha256": "94b1b45798cdada41e03fe9aec4e2534fc624c11de32888564f62df5c27d1b57",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 139,
+      "kind": "sql",
+      "first_line": 260,
+      "last_line": 260,
+      "sql_sha256": "c7239e241286c1fc96f08177f06b2305bbb101d7fc59ddc101d055ddc5acf6dd",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: underflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 140,
+      "kind": "sql",
+      "first_line": 261,
+      "last_line": 261,
+      "sql_sha256": "bfa447ae197627f2887c171f0423cbda068d9be04a43ecf250d965ca3d642453",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 141,
+      "kind": "sql",
+      "first_line": 262,
+      "last_line": 262,
+      "sql_sha256": "bca80d8948429fe8157264b98f524126cc3e013f2e7526e13506d96c53238110",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 142,
+      "kind": "sql",
+      "first_line": 263,
+      "last_line": 263,
+      "sql_sha256": "a73cc63086b694353f530e816b3fd7d4de4278c523b8be6f1d6c675856016d61",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 143,
+      "kind": "sql",
+      "first_line": 264,
+      "last_line": 264,
+      "sql_sha256": "7f5770e01ad8f7256b910c6ee223578c5ae5e60e557ff0c5a28ef668e272744e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 144,
+      "kind": "sql",
+      "first_line": 265,
+      "last_line": 265,
+      "sql_sha256": "eb6ce3b0dbb70a48df7e2519b58382ef753636214e8d1a9595a074484124d1cc",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 145,
+      "kind": "sql",
+      "first_line": 266,
+      "last_line": 266,
+      "sql_sha256": "584ed3b1c8c43700e33800502e8333b05330d1487319342fe53d73f66e78279e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 146,
+      "kind": "sql",
+      "first_line": 267,
+      "last_line": 267,
+      "sql_sha256": "81d2548cf72092acaf2e2ec0f64cf78af60e74d6b206386560a4e3f35c5a88c2",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 147,
+      "kind": "sql",
+      "first_line": 268,
+      "last_line": 268,
+      "sql_sha256": "98fa956bd58920ca0cf9a95fa0287c521bee0c05652766a134347f4ecc16308f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  value out of range: overflow"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 148,
+      "kind": "sql",
+      "first_line": 269,
+      "last_line": 269,
+      "sql_sha256": "b53db7a818dd7718f6c631a2aa2056fc703c0f71a89c37bb13b0d202b0d56bf4",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 149,
+      "kind": "sql",
+      "first_line": 272,
+      "last_line": 272,
+      "sql_sha256": "ce4c36207422eadce56e17b070f1e02fc1ca03fc0c0ae0a4180d0951b5ca4d45",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"10e400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_272"
+      ]
+    },
+    {
+      "unit": 150,
+      "kind": "sql",
+      "first_line": 274,
+      "last_line": 274,
+      "sql_sha256": "34ef08b2acce646b6b5ef942d61fea96d15a9190a81472e0b8418785d68b6f10",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"-10e400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_274"
+      ]
+    },
+    {
+      "unit": 151,
+      "kind": "sql",
+      "first_line": 276,
+      "last_line": 276,
+      "sql_sha256": "09e8f03550a8c98110fea22134a5eaf7a7b6ae1e844fdba86c7637bbb49310b8",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"10e-400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_276"
+      ]
+    },
+    {
+      "unit": 152,
+      "kind": "sql",
+      "first_line": 278,
+      "last_line": 278,
+      "sql_sha256": "0959e31d3525d8db1cdaaee9de5a083a128e583ec30ead9dce3b6fd463864160",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  \"-10e-400\" is out of range for type double precision"
+      ],
+      "adopted_excerpt_ids": [
+        "float8_source_278"
+      ]
+    },
+    {
+      "unit": 153,
+      "kind": "sql",
+      "first_line": 280,
+      "last_line": 280,
+      "sql_sha256": "aadac48a73e18162d4bdd42c44f274dc9ea525ab7b39086f56f8e542a5f7fbbe",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 154,
+      "kind": "sql",
+      "first_line": 284,
+      "last_line": 284,
+      "sql_sha256": "38d71f95a78bd14bb9059ad6dff731bea72dcf86e1b0a0ee8a60e38774c96922",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 155,
+      "kind": "sql",
+      "first_line": 287,
+      "last_line": 287,
+      "sql_sha256": "63d0f52bb0f58d8511b6092956275e4af0f31a2202cd1b5be5fe3c1572308dee",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 156,
+      "kind": "sql",
+      "first_line": 288,
+      "last_line": 288,
+      "sql_sha256": "789caedbf7ed7ba2aa47dc11c76bdf44c8d77ae5bbd2fa6740c31da44ec4294c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  smallint out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 157,
+      "kind": "sql",
+      "first_line": 289,
+      "last_line": 289,
+      "sql_sha256": "ab22660c984ca4ce8f21c28dfea99af0a0138793c34fe0b9f41215bf963870cb",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 158,
+      "kind": "sql",
+      "first_line": 290,
+      "last_line": 290,
+      "sql_sha256": "5d3b8885750bf01b2cd400441a979da75d397526403c26fa91985511c7b89a2b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  smallint out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 159,
+      "kind": "sql",
+      "first_line": 291,
+      "last_line": 291,
+      "sql_sha256": "9421ece2640e069a0b2993dd715670e0adbedcd14aeb63a4dafece17ea1cfd7f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 160,
+      "kind": "sql",
+      "first_line": 292,
+      "last_line": 292,
+      "sql_sha256": "eb21bf4d8104608896ead6ee3aef8de201147a66be081512b98ab2b56b27310d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  integer out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 161,
+      "kind": "sql",
+      "first_line": 293,
+      "last_line": 293,
+      "sql_sha256": "50c1b4b25b9c91d07851a7bccc24f0ba27433ce67f53d287f3eba106c48b6590",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 162,
+      "kind": "sql",
+      "first_line": 294,
+      "last_line": 294,
+      "sql_sha256": "a54c27dfbc6f9dbe17bcafe60c589c4c8407f936c3b52d9d43073e583ff7025f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  integer out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 163,
+      "kind": "sql",
+      "first_line": 295,
+      "last_line": 295,
+      "sql_sha256": "56d66f52dc584e5a08f4d5df704a2f11825b2fdcd546ed0995e52cb2961a5b31",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 164,
+      "kind": "sql",
+      "first_line": 296,
+      "last_line": 296,
+      "sql_sha256": "dc006916ab3c168c43541b2c93860599d48f98488aa1692ae746e87197db17f9",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  bigint out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 165,
+      "kind": "sql",
+      "first_line": 297,
+      "last_line": 297,
+      "sql_sha256": "e0839008838d2b8f3c1aaf99587fa96bde5280d4817af07d0f587b8d0f245d80",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 166,
+      "kind": "sql",
+      "first_line": 298,
+      "last_line": 298,
+      "sql_sha256": "cf9b2b9ef1c5e162371e0f43999fd06a39eda8612deb08c228bbabd3ddbbd438",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  bigint out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 167,
+      "kind": "sql",
+      "first_line": 302,
+      "last_line": 306,
+      "sql_sha256": "9c2c856633702ca8398cf68ce13950952448fb538217bf6eeae3729471d1c1b1",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 168,
+      "kind": "sql",
+      "first_line": 308,
+      "last_line": 312,
+      "sql_sha256": "aaaa72c72b9dadcc9958c7c754dcc5701f63692c267c2f7d19b645b419db710b",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 169,
+      "kind": "sql",
+      "first_line": 314,
+      "last_line": 322,
+      "sql_sha256": "3ba5eb5f2cd6c491f95135041cf4dbf7c472eec68f945a562f444561dd3eb436",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 170,
+      "kind": "sql",
+      "first_line": 324,
+      "last_line": 329,
+      "sql_sha256": "089404fd154189235ce8cee52121ddc1e113dc3ae62e07862278747e9721b8e5",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 171,
+      "kind": "sql",
+      "first_line": 331,
+      "last_line": 335,
+      "sql_sha256": "60cf08883b6a4f568be4f74a8dd48f4c8a6c8ccb2944204aa0af5c65c2367193",
+      "feature_indicators": [
+        "floating_math"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 172,
+      "kind": "sql",
+      "first_line": 337,
+      "last_line": 341,
+      "sql_sha256": "e72f9448f876de50a39262de3d0a072b0e351ba385f950a4fce05a6fce8e3610",
+      "feature_indicators": [
+        "floating_math",
+        "numeric_math",
+        "set_returning_sources",
+        "subquery"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 173,
+      "kind": "sql",
+      "first_line": 349,
+      "last_line": 349,
+      "sql_sha256": "8005863a096d9b62ad83c700263c003e02880647f5c755c1f2c54cf97faa6bd1",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 174,
+      "kind": "sql",
+      "first_line": 350,
+      "last_line": 351,
+      "sql_sha256": "87eee88034c94fdb2673a769c1cfa50cd16c22fbad74a0e06722bbd6e43317c7",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 175,
+      "kind": "sql",
+      "first_line": 352,
+      "last_line": 353,
+      "sql_sha256": "4b002dcc01859a4a681870f93590fc9bdb25f4889a106fcb5f74b4c9945dac9b",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 176,
+      "kind": "sql",
+      "first_line": 354,
+      "last_line": 354,
+      "sql_sha256": "2adc20d2c50b874c41961cc37771f897cf312d3d2d9b130a5e67ce4131992590",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  type \"no_such_type\" does not exist"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 177,
+      "kind": "sql",
+      "first_line": 355,
+      "last_line": 355,
+      "sql_sha256": "7b002d0bf558f19818509247c03ff0745a2f6682a5b6127988879820b1d4c580",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 178,
+      "kind": "sql",
+      "first_line": 356,
+      "last_line": 356,
+      "sql_sha256": "e2d121cf91613d5895cf1e86f0ea43db090a1548450b50a6d00ecdb1f14be839",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 179,
+      "kind": "sql",
+      "first_line": 357,
+      "last_line": 357,
+      "sql_sha256": "84aaac89ccc2eb816e491f507df37c5ae4fd8c972fab17963d8825ec9ca0b8b0",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 180,
+      "kind": "sql",
+      "first_line": 358,
+      "last_line": 358,
+      "sql_sha256": "057bb7bf35ce184d02ac9493b51a4ad686b82562d978ce0922f775b96bc8f261",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 181,
+      "kind": "sql",
+      "first_line": 359,
+      "last_line": 359,
+      "sql_sha256": "1c6c109fd409a52d66bf597129b67ea003d7ace1eef71fa532765563d83c96c1",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 182,
+      "kind": "sql",
+      "first_line": 367,
+      "last_line": 386,
+      "sql_sha256": "844660a6b1b4cbbfb6aa657602a63f18dacc1925c8ac30d1c89c996112ad1172",
+      "feature_indicators": [
+        "binary_io_extension",
+        "subquery"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 183,
+      "kind": "sql",
+      "first_line": 390,
+      "last_line": 535,
+      "sql_sha256": "08ef84073e22fbba275f5674f721ac6979f1449caf3927d7c7c6f66dc97c2db3",
+      "feature_indicators": [
+        "binary_io_extension",
+        "subquery"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 184,
+      "kind": "sql",
+      "first_line": 538,
+      "last_line": 538,
+      "sql_sha256": "da09f422f738ef5b24e0a578bd353f7356e2f8fd293c6b8844502e48d295cc55",
+      "feature_indicators": [
+        "binary_io_extension",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    }
+  ]
+}

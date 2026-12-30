@@ -1,0 +1,64 @@
+{
+  "cpu": 0,
+  "process_pairs": 7,
+  "rounds_per_process": 9,
+  "units": "nanoseconds/query",
+  "SQL_medians": {
+    "before": {
+      "point": 1.48,
+      "filter_offset_limit": 754.394
+    },
+    "after": {
+      "point": 1.486,
+      "filter_offset_limit": 763.359
+    }
+  },
+  "raw_SQL_samples": {
+    "before": {
+      "point": [
+        3.707,
+        3.593,
+        1.497,
+        1.477,
+        1.447,
+        1.48,
+        1.436
+      ],
+      "filter_offset_limit": [
+        769.091,
+        777.229,
+        763.619,
+        754.394,
+        743.277,
+        750.659,
+        750.878
+      ]
+    },
+    "after": {
+      "point": [
+        1.486,
+        3.428,
+        1.474,
+        3.573,
+        1.439,
+        1.491,
+        1.449
+      ],
+      "filter_offset_limit": [
+        785.14,
+        1282.443,
+        763.359,
+        1288.628,
+        754.477,
+        760.003,
+        741.228
+      ]
+    }
+  },
+  "matching_checksum": 16394496000,
+  "executable_sha256": {
+    "before": "16cb837784e6841635db8b8d38cf90c697bc7836a5e4a5c6db7cb4c7ee3e6691",
+    "after": "16cb837784e6841635db8b8d38cf90c697bc7836a5e4a5c6db7cb4c7ee3e6691"
+  },
+  "scope": "Existing point/scan regression check, saved before and rebuilt after GCC16 Release module executables; alternating CPU-pinned processes after compiler/test jobs completed. Not statistical-aggregate throughput or a PostgreSQL/storage comparison."
+}

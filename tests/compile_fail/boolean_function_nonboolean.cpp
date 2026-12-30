@@ -1,0 +1,3 @@
+#include <ctdb/api.hpp>
+using T=ctdb::sql::create_table<"CREATE TABLE t(id INTEGER PRIMARY KEY,v TEXT)">;
+ctdb::sql::query<"SELECT booleq(id,id) FROM t",ctdb::sql::catalog<T>> rejected;

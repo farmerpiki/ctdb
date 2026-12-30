@@ -1,0 +1,6842 @@
+{
+  "format": 1,
+  "source": "src/test/regress/sql/strings.sql",
+  "source_sha256": "43fe7183aff92c0375d5fef2d1f58f78846beaedf452d967037dcecae16e3959",
+  "expected_sha256": "9113d27e83347e54af4c3fe774e7749c25fa0c674af983ef34fb658df848a75c",
+  "statement_count": 505,
+  "display_count": 2,
+  "copy_data_count": 0,
+  "expected_echo_matches": 507,
+  "expected_error_lines": 75,
+  "scope": "Full lexical statement inventory, including E/U&/dollar literals and changes to standard_conforming_strings. Feature indicators are triage, not support claims. Expected errors follow the pinned echo; null means no echo association. This script is not adopted whole.",
+  "statements": [
+    {
+      "unit": 1,
+      "kind": "sql",
+      "first_line": 8,
+      "last_line": 11,
+      "sql_sha256": "80caa84df7f4a9ad01c99a2ef726b8807c83e138a4969b7c2d0d756d6c0b54cf",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 2,
+      "kind": "sql",
+      "first_line": 14,
+      "last_line": 17,
+      "sql_sha256": "2940a9611e5fd305b877173a00804681b34b3f907a575ceda58e3f6ece4a4f9f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  syntax error at or near \"' - third line'\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 3,
+      "kind": "sql",
+      "first_line": 20,
+      "last_line": 20,
+      "sql_sha256": "4e5ed6f27e1b407bedab0c25a85019cdbcc31f0cc2af1ca5afb1f20450ed0cf9",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 4,
+      "kind": "sql",
+      "first_line": 22,
+      "last_line": 22,
+      "sql_sha256": "b72d990e9de273751a35e8ee7ad99bc235c07ea1dd6938541be4a6c63a8c715a",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 5,
+      "kind": "sql",
+      "first_line": 23,
+      "last_line": 23,
+      "sql_sha256": "b7c64891f4f4303fa83e9042b920e4ee0b34f257a4884469f5b4d40b1591ddd5",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 6,
+      "kind": "sql",
+      "first_line": 24,
+      "last_line": 24,
+      "sql_sha256": "ed8e91c68a41df31d99ecf38a9f64256f2ea0e5b7ff7779094c8a7792555a04b",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 7,
+      "kind": "sql",
+      "first_line": 26,
+      "last_line": 26,
+      "sql_sha256": "04cc0f0b97fce24490bba0f2ef2660fc7e136ecf530116d9ef8788adc79ba46b",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 8,
+      "kind": "sql",
+      "first_line": 27,
+      "last_line": 27,
+      "sql_sha256": "3f759225159cd9995db8e5e4efb672dda0cd2a8dff68745a8211fac849c84b39",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 9,
+      "kind": "sql",
+      "first_line": 29,
+      "last_line": 29,
+      "sql_sha256": "ee2ca5d7383e04bdd1780c521c27ec4239762f0fe66b4ece7ce98b677e72c16c",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 10,
+      "kind": "sql",
+      "first_line": 30,
+      "last_line": 30,
+      "sql_sha256": "e738ce7d713fc682a1edb8d75d2dbcf7e4a003b9244756eaaffee442d90b5704",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 11,
+      "kind": "sql",
+      "first_line": 31,
+      "last_line": 31,
+      "sql_sha256": "b529da32f6679b1b875f5aec821ff7f800b9188f3975b13e0c56b36899295fba",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  UESCAPE must be followed by a simple string literal at or near \"+\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 12,
+      "kind": "sql",
+      "first_line": 32,
+      "last_line": 32,
+      "sql_sha256": "d9996a41c1ca4bc061b1d89113519fa251a82b4b6aa4524c3a28e2b9f0ab4c7a",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape character at or near \"'+'\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 13,
+      "kind": "sql",
+      "first_line": 34,
+      "last_line": 34,
+      "sql_sha256": "dfc37c512b2f160c3b1a1e5b39f2ae00bf1f48f468358b14221c0b163241b6f9",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 14,
+      "kind": "sql",
+      "first_line": 35,
+      "last_line": 35,
+      "sql_sha256": "1791070cf8cdf7994b5b35b37d344cc3e9cfdf1e2cd787518c43b7514091dd00",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 15,
+      "kind": "sql",
+      "first_line": 36,
+      "last_line": 36,
+      "sql_sha256": "cd23a4a72e75f00373cefb2707c6b707add47fbdb87ab81efbb2bdf5c4395cd5",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 16,
+      "kind": "sql",
+      "first_line": 37,
+      "last_line": 37,
+      "sql_sha256": "11276b52621eb85a5e382d167e95030be0c3d5d132fb4c15f08a0317e7b097ee",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 17,
+      "kind": "sql",
+      "first_line": 38,
+      "last_line": 38,
+      "sql_sha256": "7a0706bfe99670e621868083f5f70d068e6d788a1b4525ba414e168ecba2f3c2",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 18,
+      "kind": "sql",
+      "first_line": 39,
+      "last_line": 39,
+      "sql_sha256": "42df2cf551bb9084b16cc9696541438251623e0346441e9271112c7ae3a5af6c",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape value"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 19,
+      "kind": "sql",
+      "first_line": 42,
+      "last_line": 42,
+      "sql_sha256": "8e92f4c817fd74e60c0c258d1f2d0a820db83afd5f51f54a0fac873f1bcafbed",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 20,
+      "kind": "sql",
+      "first_line": 43,
+      "last_line": 43,
+      "sql_sha256": "984902e155dad4a9f8c66b8b8d4231a1835373e8504a2e666fb9203afb511df5",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 21,
+      "kind": "sql",
+      "first_line": 44,
+      "last_line": 44,
+      "sql_sha256": "860a6ed9a70c41dc441d8e5f7fcb2f2628ade117fc3b7bdda19f69b9466a9af4",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 22,
+      "kind": "sql",
+      "first_line": 45,
+      "last_line": 45,
+      "sql_sha256": "b66a65eeb60290f848816855c13daae8416a2393c4aa6049237cdf80cea8fbbb",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 23,
+      "kind": "sql",
+      "first_line": 46,
+      "last_line": 46,
+      "sql_sha256": "89a24ca3ed4e1fd60f79bc6f3fb4578ccb9f3df755b2ce5b3ee5dd743ef39af1",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair at or near \"'\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 24,
+      "kind": "sql",
+      "first_line": 47,
+      "last_line": 47,
+      "sql_sha256": "b25f9197749b411ca0e48dad84e6320238791ef212de6fbe39d68589b9a73041",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair at or near \"x\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 25,
+      "kind": "sql",
+      "first_line": 48,
+      "last_line": 48,
+      "sql_sha256": "d237d00b260507d8a46898e5fea7fc37bca6f27de584608d07373720ca06a95d",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair at or near \"\\\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 26,
+      "kind": "sql",
+      "first_line": 49,
+      "last_line": 49,
+      "sql_sha256": "137bd62b12d40e2d35ef8e704744fcf6e41864afaa10483ac60f3de4fcf34966",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair at or near \"\\u0061\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 27,
+      "kind": "sql",
+      "first_line": 50,
+      "last_line": 50,
+      "sql_sha256": "e9aa8e6aa4bae6ddcab6bab36b0febf65661a0ee1d5da5188c139f5bdaef6d60",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair at or near \"\\U00000061\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 28,
+      "kind": "sql",
+      "first_line": 51,
+      "last_line": 51,
+      "sql_sha256": "69d390d7cdf61b38f3aa1ab28bbd648fc522bb039f7250c3947a9c0d2c4d0e4b",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape value at or near \"\\U002FFFFF\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 29,
+      "kind": "sql",
+      "first_line": 53,
+      "last_line": 53,
+      "sql_sha256": "acca1711987a3ca121fa79a35ad9edc5947e115e1bfa932e3ad2d1aa0631e6f7",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 30,
+      "kind": "sql",
+      "first_line": 55,
+      "last_line": 55,
+      "sql_sha256": "b72d990e9de273751a35e8ee7ad99bc235c07ea1dd6938541be4a6c63a8c715a",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  unsafe use of string constant with Unicode escapes"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 31,
+      "kind": "sql",
+      "first_line": 56,
+      "last_line": 56,
+      "sql_sha256": "b7c64891f4f4303fa83e9042b920e4ee0b34f257a4884469f5b4d40b1591ddd5",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  unsafe use of string constant with Unicode escapes"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 32,
+      "kind": "sql",
+      "first_line": 58,
+      "last_line": 58,
+      "sql_sha256": "04cc0f0b97fce24490bba0f2ef2660fc7e136ecf530116d9ef8788adc79ba46b",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  unsafe use of string constant with Unicode escapes"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 33,
+      "kind": "sql",
+      "first_line": 59,
+      "last_line": 59,
+      "sql_sha256": "3f759225159cd9995db8e5e4efb672dda0cd2a8dff68745a8211fac849c84b39",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 34,
+      "kind": "sql",
+      "first_line": 61,
+      "last_line": 61,
+      "sql_sha256": "ee2ca5d7383e04bdd1780c521c27ec4239762f0fe66b4ece7ce98b677e72c16c",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  unsafe use of string constant with Unicode escapes"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 35,
+      "kind": "sql",
+      "first_line": 62,
+      "last_line": 62,
+      "sql_sha256": "e738ce7d713fc682a1edb8d75d2dbcf7e4a003b9244756eaaffee442d90b5704",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  unsafe use of string constant with Unicode escapes"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 36,
+      "kind": "sql",
+      "first_line": 63,
+      "last_line": 63,
+      "sql_sha256": "d9996a41c1ca4bc061b1d89113519fa251a82b4b6aa4524c3a28e2b9f0ab4c7a",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "unicode_or_escape_lexing"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  unsafe use of string constant with Unicode escapes"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 37,
+      "kind": "sql",
+      "first_line": 65,
+      "last_line": 65,
+      "sql_sha256": "bdd5d5ee430f19ef386d1ebd6266e00d3ec382b7779f1ce64fc98cb60ad66d05",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 38,
+      "kind": "sql",
+      "first_line": 68,
+      "last_line": 68,
+      "sql_sha256": "7289a63756acfe64c3f00d48242497b7cf7390a94826b293b7058dfe348ed35f",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 39,
+      "kind": "sql",
+      "first_line": 69,
+      "last_line": 69,
+      "sql_sha256": "24d8d8192d719a7f8589c6c8774f11a53037703eb9c205af1aa6f7084329965d",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 40,
+      "kind": "sql",
+      "first_line": 70,
+      "last_line": 70,
+      "sql_sha256": "d3767a76334767f6d892138ecc877787199256ded44fb7e23e34b1117414f046",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 41,
+      "kind": "sql",
+      "first_line": 71,
+      "last_line": 71,
+      "sql_sha256": "9d36ac9396c210e757e4824b5e210524dff2396d77d4fb5afbdbf5a4e24c90a5",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid hexadecimal data: odd number of digits"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 42,
+      "kind": "sql",
+      "first_line": 72,
+      "last_line": 72,
+      "sql_sha256": "252bb1884ca35595668cd82fda8187003f5256589d2153bab215f1d6e2b3f170",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid hexadecimal digit: \"x\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 43,
+      "kind": "sql",
+      "first_line": 73,
+      "last_line": 73,
+      "sql_sha256": "80c2f0e24e14b1c70fced933c5dc31e86490766def4731090bd33eecf53c4499",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 44,
+      "kind": "sql",
+      "first_line": 74,
+      "last_line": 74,
+      "sql_sha256": "393f284404806e92dd70fbf9d60f561226b3463ce3eea5414520031e4172741e",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 45,
+      "kind": "sql",
+      "first_line": 75,
+      "last_line": 75,
+      "sql_sha256": "796d6cedeb7db0498536c87c7bbeb13f262d65953ce73e6df0b097e66a7c77ca",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 46,
+      "kind": "sql",
+      "first_line": 76,
+      "last_line": 76,
+      "sql_sha256": "a9899797793b9f431f0f758336af8b83775bcdc2a4e048b02abc87299be7e11f",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 47,
+      "kind": "sql",
+      "first_line": 77,
+      "last_line": 77,
+      "sql_sha256": "843f24ae322bc2e0212696d865a19ae097b20c682744fa48f87c69fe176aa2db",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 48,
+      "kind": "sql",
+      "first_line": 78,
+      "last_line": 78,
+      "sql_sha256": "6e0f1d98d9b853857361a2ede4d94f1e092ec505f1d3420a206c064aa9596039",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid input syntax for type bytea"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 49,
+      "kind": "sql",
+      "first_line": 80,
+      "last_line": 80,
+      "sql_sha256": "51acb439b26b69c40d7fe8ffd2fdd3f01a34be6e58cc56bce7e21419f9f014f8",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "reverse"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 50,
+      "kind": "sql",
+      "first_line": 81,
+      "last_line": 81,
+      "sql_sha256": "a7cd9183c8d900435f24aef57ead08340df206fce6c5e7524ef612be2aa70eba",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "reverse"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 51,
+      "kind": "sql",
+      "first_line": 82,
+      "last_line": 82,
+      "sql_sha256": "e414b84ef3a1812cee435fa5fa4cb887ba7d52d940740bb9459d46d105054cde",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "reverse"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 52,
+      "kind": "sql",
+      "first_line": 84,
+      "last_line": 84,
+      "sql_sha256": "6d217b0f601093813999f8b6a78d8205619d2a863d5e268bdb6831b63fed0d01",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 53,
+      "kind": "sql",
+      "first_line": 85,
+      "last_line": 85,
+      "sql_sha256": "24d8d8192d719a7f8589c6c8774f11a53037703eb9c205af1aa6f7084329965d",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 54,
+      "kind": "sql",
+      "first_line": 86,
+      "last_line": 86,
+      "sql_sha256": "d3767a76334767f6d892138ecc877787199256ded44fb7e23e34b1117414f046",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 55,
+      "kind": "sql",
+      "first_line": 87,
+      "last_line": 87,
+      "sql_sha256": "80c2f0e24e14b1c70fced933c5dc31e86490766def4731090bd33eecf53c4499",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 56,
+      "kind": "sql",
+      "first_line": 88,
+      "last_line": 88,
+      "sql_sha256": "393f284404806e92dd70fbf9d60f561226b3463ce3eea5414520031e4172741e",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 57,
+      "kind": "sql",
+      "first_line": 89,
+      "last_line": 89,
+      "sql_sha256": "796d6cedeb7db0498536c87c7bbeb13f262d65953ce73e6df0b097e66a7c77ca",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 58,
+      "kind": "sql",
+      "first_line": 90,
+      "last_line": 90,
+      "sql_sha256": "843f24ae322bc2e0212696d865a19ae097b20c682744fa48f87c69fe176aa2db",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 59,
+      "kind": "sql",
+      "first_line": 93,
+      "last_line": 93,
+      "sql_sha256": "da85f649d9a058799586485eddaaedbfcb3f1b8af423d618c012b923b3618753",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 60,
+      "kind": "sql",
+      "first_line": 94,
+      "last_line": 94,
+      "sql_sha256": "3372f922eefe34d8e3a5c4cdfa28798130a2d18a6c8a6332527af158e50f7400",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 61,
+      "kind": "sql",
+      "first_line": 95,
+      "last_line": 95,
+      "sql_sha256": "f52c80797f42625ceefac0c27a3f6eed3a64357f6afbdc92203a7d2508a93818",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 62,
+      "kind": "sql",
+      "first_line": 96,
+      "last_line": 96,
+      "sql_sha256": "6cbe7eb2f5ee1648312d4b87887da92c2442ba2e325ab70d18ca6efeb472cba3",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 63,
+      "kind": "sql",
+      "first_line": 103,
+      "last_line": 103,
+      "sql_sha256": "728a1cc399e0c17e05854c483dd54cc277a68068ea03ff4fa9255a708527dd1f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_char_to_text_103"
+      ]
+    },
+    {
+      "unit": 64,
+      "kind": "sql",
+      "first_line": 105,
+      "last_line": 105,
+      "sql_sha256": "7b0c17022da797a4c74f891c7fbd525c2925d62cb9d3a0db14c9afe98f209199",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 65,
+      "kind": "sql",
+      "first_line": 107,
+      "last_line": 107,
+      "sql_sha256": "30e7cf3094ef301ff3076cdff56fcf8822162cedf172bb7ff93cb7a6bdff10d4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 66,
+      "kind": "sql",
+      "first_line": 110,
+      "last_line": 110,
+      "sql_sha256": "93d9db19c410301be43818e36afc041ba279561e041541e1964ef7d1d595288b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 67,
+      "kind": "sql",
+      "first_line": 113,
+      "last_line": 113,
+      "sql_sha256": "0f224a12c602965ca50c0ee2ed1d3341827c7bf0dd2a381b46cece7fb6a98455",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 68,
+      "kind": "sql",
+      "first_line": 115,
+      "last_line": 115,
+      "sql_sha256": "4afb7a9f3868f30b35e953929ab05152ed64ce4b32666c85fad131c5951cb91b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 69,
+      "kind": "sql",
+      "first_line": 117,
+      "last_line": 117,
+      "sql_sha256": "891e0fe58f20c13d75aef8679125358f83f5e82a7a0fda975b519ce25d7a718c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 70,
+      "kind": "sql",
+      "first_line": 119,
+      "last_line": 119,
+      "sql_sha256": "990e48d019d02ceba4de40c4fd7fc3abdc0aab8dc62c765011e026d785f0e29d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 71,
+      "kind": "sql",
+      "first_line": 121,
+      "last_line": 121,
+      "sql_sha256": "0a1210348a273e7b1723fcb67a8687b5969ab31e64e4dce447e0399f0af364c9",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 72,
+      "kind": "sql",
+      "first_line": 123,
+      "last_line": 123,
+      "sql_sha256": "e2bb3cab066cbcd15b55fd57fa29c5c702221a6c9e5831976f035cda697f337d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 73,
+      "kind": "sql",
+      "first_line": 131,
+      "last_line": 131,
+      "sql_sha256": "f0f2218e2c477cfd58a0a85d95db77c338dcde1f504acbc78f63a7f2e80c9310",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_131"
+      ]
+    },
+    {
+      "unit": 74,
+      "kind": "sql",
+      "first_line": 133,
+      "last_line": 133,
+      "sql_sha256": "5c7a8ae469c00b146b45856e9c0b28db832a4faebbf687feaaebdad099d0d2de",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_133"
+      ]
+    },
+    {
+      "unit": 75,
+      "kind": "sql",
+      "first_line": 135,
+      "last_line": 135,
+      "sql_sha256": "2cc9d9c83e50acda0c9e96dad5cf33732ef5d1f91b2575e4951c8db6ae1ea33f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_135"
+      ]
+    },
+    {
+      "unit": 76,
+      "kind": "sql",
+      "first_line": 137,
+      "last_line": 137,
+      "sql_sha256": "5fb86120d704a123561ca2d8b8187fca5c5cda03fc3c49f5ff29c788750f4c23",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_137"
+      ]
+    },
+    {
+      "unit": 77,
+      "kind": "sql",
+      "first_line": 140,
+      "last_line": 140,
+      "sql_sha256": "bac0d4bfbacec29615064d558c8717110c63b6cb34933cad60b58d71f9bd1b93",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_140"
+      ]
+    },
+    {
+      "unit": 78,
+      "kind": "sql",
+      "first_line": 142,
+      "last_line": 142,
+      "sql_sha256": "e037d0ac9d10936990194dc751fe05dd146171e5d92d841f078d55b1c9620695",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_142"
+      ]
+    },
+    {
+      "unit": 79,
+      "kind": "sql",
+      "first_line": 145,
+      "last_line": 145,
+      "sql_sha256": "a435b08c7b84cda63b0d6cfd34c41a2890abd777786e2f9990774db220ee5ddc",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_145"
+      ]
+    },
+    {
+      "unit": 80,
+      "kind": "sql",
+      "first_line": 146,
+      "last_line": 146,
+      "sql_sha256": "5de1728df422ae403328bf07329555a8b1380e6f32a66227ffa65605296f640d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_146"
+      ]
+    },
+    {
+      "unit": 81,
+      "kind": "sql",
+      "first_line": 147,
+      "last_line": 147,
+      "sql_sha256": "0312e86c3ed0c336f91c70e0edd8f3ed34e73e5c126380a7bbda526b7a207045",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  negative substring length not allowed"
+      ],
+      "adopted_excerpt_ids": [
+        "strings_147"
+      ]
+    },
+    {
+      "unit": 82,
+      "kind": "sql",
+      "first_line": 150,
+      "last_line": 150,
+      "sql_sha256": "dcff9007885f1a8ae2be601769a4bb2c71edc41e250fc94aae2c3629340b9ad3",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_150"
+      ]
+    },
+    {
+      "unit": 83,
+      "kind": "sql",
+      "first_line": 152,
+      "last_line": 152,
+      "sql_sha256": "f7584b3577a30d13f9295505188a7ac7b5687ff0272e07822713cfd2e239054e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_152"
+      ]
+    },
+    {
+      "unit": 84,
+      "kind": "sql",
+      "first_line": 155,
+      "last_line": 155,
+      "sql_sha256": "ccaf9187ec62675bbebf7d3aee787b7b016b40de4f9b60b0a851b609d6a7cb77",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_155"
+      ]
+    },
+    {
+      "unit": 85,
+      "kind": "sql",
+      "first_line": 158,
+      "last_line": 158,
+      "sql_sha256": "f516afee3289f2c4c77e875650421e0e50023cd7b94b0ec1f7bcf83e6d4296d0",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_158"
+      ]
+    },
+    {
+      "unit": 86,
+      "kind": "sql",
+      "first_line": 159,
+      "last_line": 159,
+      "sql_sha256": "23a16cd72ea84613f6578f82a06626993a7153bb94c7c6ff38cfac626ea31421",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_159"
+      ]
+    },
+    {
+      "unit": 87,
+      "kind": "sql",
+      "first_line": 160,
+      "last_line": 160,
+      "sql_sha256": "0f8543b46467d33efb4c764511831a1ffc84bf844f6374d9fded7803ea22994c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_160"
+      ]
+    },
+    {
+      "unit": 88,
+      "kind": "sql",
+      "first_line": 163,
+      "last_line": 163,
+      "sql_sha256": "3c92ba0ace74e5d162dda436390037b7018339e22488a57621c434f87b9db57d",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_163"
+      ]
+    },
+    {
+      "unit": 89,
+      "kind": "sql",
+      "first_line": 164,
+      "last_line": 164,
+      "sql_sha256": "5b28c88bd67433bd69d8c706cb7eedf2903517bb0c50ee2f403260df0d3839d2",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_164"
+      ]
+    },
+    {
+      "unit": 90,
+      "kind": "sql",
+      "first_line": 167,
+      "last_line": 167,
+      "sql_sha256": "4ccc234ff80f0ea95de70e52b3e630b4458261d932924db5cda97b242b557b23",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_167"
+      ]
+    },
+    {
+      "unit": 91,
+      "kind": "sql",
+      "first_line": 168,
+      "last_line": 168,
+      "sql_sha256": "d454eb2e79d4e42420980536df961aba0c839ef21db64e42fdb421e90a401912",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_168"
+      ]
+    },
+    {
+      "unit": 92,
+      "kind": "sql",
+      "first_line": 169,
+      "last_line": 169,
+      "sql_sha256": "3b230371b7e261a66b2b49c4d5299d1cf054a17498e8524c171006fa20bcace3",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_169"
+      ]
+    },
+    {
+      "unit": 93,
+      "kind": "sql",
+      "first_line": 172,
+      "last_line": 172,
+      "sql_sha256": "b7e126504484c29f7cdbb259195a07d428e7947b702c41d6fdd885fa922e0669",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  SQL regular expression may not contain more than two escape-double-quote separators"
+      ],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_172"
+      ]
+    },
+    {
+      "unit": 94,
+      "kind": "sql",
+      "first_line": 175,
+      "last_line": 175,
+      "sql_sha256": "c2e8a55f52cf08d5ad85832de8838815d3e29ac9932173acaa394542a77a78ce",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_175"
+      ]
+    },
+    {
+      "unit": 95,
+      "kind": "sql",
+      "first_line": 176,
+      "last_line": 176,
+      "sql_sha256": "e72f277f15b998f522fb243c3b64031af90842fbe81163afe8561229f57f4130",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "pattern_substring_strings_176"
+      ]
+    },
+    {
+      "unit": 96,
+      "kind": "sql",
+      "first_line": 180,
+      "last_line": 180,
+      "sql_sha256": "11f324955a2316cc63cd6d98bac3eb08f20880c0329a2db8260b44a1c8e4509b",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 97,
+      "kind": "sql",
+      "first_line": 183,
+      "last_line": 183,
+      "sql_sha256": "9c8038eada7a95660d46a95e75e275e1667e11993a486d530c9df41b41676c8f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 98,
+      "kind": "sql",
+      "first_line": 185,
+      "last_line": 185,
+      "sql_sha256": "8335dba457fde24f567859815544ddec3b6c7415c0591dd309b5e0dfac91c0e2",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 99,
+      "kind": "sql",
+      "first_line": 188,
+      "last_line": 188,
+      "sql_sha256": "e5a87538f06b8d98060a930886b2954378e9c04bb5dfec4fa99d7f2b86172834",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_188"
+      ]
+    },
+    {
+      "unit": 100,
+      "kind": "sql",
+      "first_line": 189,
+      "last_line": 189,
+      "sql_sha256": "e5015ca5bf7fd622445d206bd4ab304ebeda56aecc1928cb9651449ae88ce487",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_189"
+      ]
+    },
+    {
+      "unit": 101,
+      "kind": "sql",
+      "first_line": 190,
+      "last_line": 190,
+      "sql_sha256": "012dc04a0732d7328c9751f64dbbb313fcd879b70304e7001234de6ba3c72784",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_190"
+      ]
+    },
+    {
+      "unit": 102,
+      "kind": "sql",
+      "first_line": 191,
+      "last_line": 191,
+      "sql_sha256": "b84c4940d70d906a3af78f31e3546fcbc2d57466331cd5bee8c32f821d58b6b5",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_191"
+      ]
+    },
+    {
+      "unit": 103,
+      "kind": "sql",
+      "first_line": 193,
+      "last_line": 193,
+      "sql_sha256": "1191e05bcfbf7d9f3ada703cf30ac09f0806b26e9b8059c82d681da0652304fa",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_193"
+      ]
+    },
+    {
+      "unit": 104,
+      "kind": "sql",
+      "first_line": 195,
+      "last_line": 195,
+      "sql_sha256": "a1b282ff95228871280d1ad8367acc93c7e1e34817e3a67d150ae03f89e8e319",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_195"
+      ]
+    },
+    {
+      "unit": 105,
+      "kind": "sql",
+      "first_line": 197,
+      "last_line": 197,
+      "sql_sha256": "f15265aafec833f237b1087cd5c9343faa680d2c5dd5cb9d4437ef8674577dea",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_197"
+      ]
+    },
+    {
+      "unit": 106,
+      "kind": "sql",
+      "first_line": 198,
+      "last_line": 198,
+      "sql_sha256": "5bda20cbad2d5b188d23fd17bd8728d7c7ce716d4014c0b5421f53d01339e021",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid escape string"
+      ],
+      "adopted_excerpt_ids": [
+        "similar_strings_198"
+      ]
+    },
+    {
+      "unit": 107,
+      "kind": "sql",
+      "first_line": 203,
+      "last_line": 203,
+      "sql_sha256": "87edf17e65adfa87c3f28436a286518f6ea6ae1cef48da409be7f582362fadd1",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_203"
+      ]
+    },
+    {
+      "unit": 108,
+      "kind": "sql",
+      "first_line": 205,
+      "last_line": 205,
+      "sql_sha256": "5885d49e1e7fd02c47916acb89af0b1d277d705db5a0f64e43869e999d7466cc",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_205"
+      ]
+    },
+    {
+      "unit": 109,
+      "kind": "sql",
+      "first_line": 207,
+      "last_line": 207,
+      "sql_sha256": "58d2e429e6d9526035ec5e675560f95f305be9c8b8df0412c4a26f1f30d7f56b",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_207"
+      ]
+    },
+    {
+      "unit": 110,
+      "kind": "sql",
+      "first_line": 209,
+      "last_line": 209,
+      "sql_sha256": "b15e83f71bd988084243f97dba611f8b134cdbf870502e9b132612cbdb553738",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_209"
+      ]
+    },
+    {
+      "unit": 111,
+      "kind": "sql",
+      "first_line": 211,
+      "last_line": 211,
+      "sql_sha256": "c570b13ba9963f3e471b6b1ae660ac5e2efc675004bd8e2aa4b089d85f00d558",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_211"
+      ]
+    },
+    {
+      "unit": 112,
+      "kind": "sql",
+      "first_line": 213,
+      "last_line": 213,
+      "sql_sha256": "eb0b9e3a61bfa11edbc33bdb9d45c0cf5f24882c1445f195a05c4ac27834cddd",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_213"
+      ]
+    },
+    {
+      "unit": 113,
+      "kind": "sql",
+      "first_line": 215,
+      "last_line": 215,
+      "sql_sha256": "5ecc8f2ac91bc5e904d6520dfcfe34ba2bcd668d4d7a0a873455242ccc3e9875",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_215"
+      ]
+    },
+    {
+      "unit": 114,
+      "kind": "sql",
+      "first_line": 218,
+      "last_line": 218,
+      "sql_sha256": "5946fcc780da2ea2b9cf568e5e15da4d74f2a40ef5b2e3af5d089e6d098e0d6e",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_218"
+      ]
+    },
+    {
+      "unit": 115,
+      "kind": "sql",
+      "first_line": 221,
+      "last_line": 221,
+      "sql_sha256": "dde004786168b0794e19ee4d10c2f016fa7930ae8cd882a6341d0cea8e994881",
+      "feature_indicators": [
+        "explain_plan",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "similar_strings_221"
+      ]
+    },
+    {
+      "unit": 116,
+      "kind": "sql",
+      "first_line": 224,
+      "last_line": 224,
+      "sql_sha256": "c647de638fa49b07b80453c4d5817515daa4b36975163fc7adc0208e3ee45914",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 117,
+      "kind": "sql",
+      "first_line": 225,
+      "last_line": 225,
+      "sql_sha256": "0dbdfff28828aa9252c8193ab97389e112dfa348b7e2f02cba6174bd3274ecfd",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 118,
+      "kind": "sql",
+      "first_line": 226,
+      "last_line": 226,
+      "sql_sha256": "ca95aa4984e4562c18a465939c8debfe7c8066de482e2e757d05bfd9d769102e",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 119,
+      "kind": "sql",
+      "first_line": 228,
+      "last_line": 228,
+      "sql_sha256": "ffed9c2ddaedc16273acf87f41be1e1f986a40de232615a50f7be840945efcf6",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 120,
+      "kind": "sql",
+      "first_line": 230,
+      "last_line": 230,
+      "sql_sha256": "a4aab8af00e8309319b83e2fddbf4a0e878b4d098efe7b287b4523a7b9418d07",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 121,
+      "kind": "sql",
+      "first_line": 231,
+      "last_line": 231,
+      "sql_sha256": "b9bb00cbb9b5db7dfa18e26d2c1b4076d8e701384617834be0d70fe0d61106e3",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 122,
+      "kind": "sql",
+      "first_line": 232,
+      "last_line": 232,
+      "sql_sha256": "d4f60dfd5ab56d9d4715b760a29d2d650703608cc3a2e3e6bf1cb539b7e06b18",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 123,
+      "kind": "sql",
+      "first_line": 234,
+      "last_line": 234,
+      "sql_sha256": "1cd0c984f7424776f2a1d93f18541d85177bab7ba0f09d5b5d02552acfebd391",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid regular expression option: \"z\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 124,
+      "kind": "sql",
+      "first_line": 237,
+      "last_line": 237,
+      "sql_sha256": "64937d503d3e5bdbb36034d3181339d6087104955fced63afe625d262e92bb4e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 125,
+      "kind": "sql",
+      "first_line": 238,
+      "last_line": 238,
+      "sql_sha256": "6da9975e22346f19ddff8e29782fe483222d522e77a36afbb2c4a2a534fab743",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 126,
+      "kind": "sql",
+      "first_line": 239,
+      "last_line": 239,
+      "sql_sha256": "f1d37493627697b36a89142b6e9fab1a9367d7fbf207d98bc2fd194c86b70110",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 127,
+      "kind": "sql",
+      "first_line": 240,
+      "last_line": 240,
+      "sql_sha256": "4c699992607911b1c77a927c140f29661588919250fd47f0eb46a0e2da773818",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 128,
+      "kind": "sql",
+      "first_line": 241,
+      "last_line": 241,
+      "sql_sha256": "0c0e9ab1a67d024f1271f61f1a2f6da32e96e90c8418a08324454ca3f608172c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 129,
+      "kind": "sql",
+      "first_line": 242,
+      "last_line": 242,
+      "sql_sha256": "7d2b04bb2d1dfd337a0d32b49cedb73eef14fb408012e02a9f638721dc3e9f8c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 130,
+      "kind": "sql",
+      "first_line": 243,
+      "last_line": 243,
+      "sql_sha256": "cd76c5aba41f198eac5c305adb58d126eea7a70b92e541bcf9e264b432edc7d1",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 131,
+      "kind": "sql",
+      "first_line": 244,
+      "last_line": 244,
+      "sql_sha256": "5c7622c8446e23ff47a0c4fff40b821786cbbb3be1367bbd1b5ae17c630b9fa8",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 132,
+      "kind": "sql",
+      "first_line": 246,
+      "last_line": 246,
+      "sql_sha256": "81ab0f65ba0ccd85f3bf2c986355840f76df2b424e8661ccfd999f91f5e44b9e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 133,
+      "kind": "sql",
+      "first_line": 248,
+      "last_line": 248,
+      "sql_sha256": "cf6bbf6673850409d7a464f3bf5d4009e33d626e971ff6278b44362b3e240a15",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"start\": -1"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 134,
+      "kind": "sql",
+      "first_line": 249,
+      "last_line": 249,
+      "sql_sha256": "7dc124c71a7158efbc446282e9bd58d0e62a11e5ed9ad68ceb429069cd6c2c0f",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"n\": -1"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 135,
+      "kind": "sql",
+      "first_line": 251,
+      "last_line": 251,
+      "sql_sha256": "785d9ffb4ce448165b1c57f42cdc8d03d47572c3fbf2962f712e7795360e4733",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid regular expression option: \"1\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 136,
+      "kind": "sql",
+      "first_line": 254,
+      "last_line": 254,
+      "sql_sha256": "f9615c97be1eead74dbbdb173a15bea53bcb3335ba632dac3bfae0ea57dd20fb",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 137,
+      "kind": "sql",
+      "first_line": 255,
+      "last_line": 255,
+      "sql_sha256": "53d891a730fdf2f1cacd971df5dc2882e472f69f9a1b53b2fa19f7b700625d68",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 138,
+      "kind": "sql",
+      "first_line": 256,
+      "last_line": 256,
+      "sql_sha256": "dd6c4aba84fb04014b88b1b5049be8e3f2bf55688d59e1979442602a338375ed",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 139,
+      "kind": "sql",
+      "first_line": 257,
+      "last_line": 257,
+      "sql_sha256": "82dcd157e56613f76c87a71dbffaa531fdb88f897f73b467101e495328a59592",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 140,
+      "kind": "sql",
+      "first_line": 258,
+      "last_line": 258,
+      "sql_sha256": "96186c8f30d5dc4aca69d3bf79d0587502f9f01011c7b2aeee89bd9a994d4f0a",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 141,
+      "kind": "sql",
+      "first_line": 259,
+      "last_line": 259,
+      "sql_sha256": "a8e78f847b4b4b5aa2f0ce395f226315d9eff641c889207bfa4e607df35aeae0",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 142,
+      "kind": "sql",
+      "first_line": 261,
+      "last_line": 261,
+      "sql_sha256": "d9cda314aa90eae4f35c393ddf0a5e4056905652d76446e0ebe9a8c93520107c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"start\": 0"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 143,
+      "kind": "sql",
+      "first_line": 262,
+      "last_line": 262,
+      "sql_sha256": "7e18294e96b0dc030b3aeab46064894d3fef0728f4bc4c86d7d730f8c0fb3d24",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"start\": -3"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 144,
+      "kind": "sql",
+      "first_line": 265,
+      "last_line": 265,
+      "sql_sha256": "18c71d435e6bec88b368dc6446a107fbeeb3ab626e24d9be6205cf98114b8032",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 145,
+      "kind": "sql",
+      "first_line": 266,
+      "last_line": 266,
+      "sql_sha256": "52be8687ccf461699f9dd13719573d535b50fc71d3b429d917fbc8e215cb185a",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 146,
+      "kind": "sql",
+      "first_line": 267,
+      "last_line": 267,
+      "sql_sha256": "13d7ebda0b58d8187c68d1531f52ac94c5d5658802adaf15b281ed4ac303c62c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 147,
+      "kind": "sql",
+      "first_line": 268,
+      "last_line": 268,
+      "sql_sha256": "804d06a69080bcb2ca53909ed834af9ecb2dfd5223158abd2eedbde0b2fb53ac",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 148,
+      "kind": "sql",
+      "first_line": 269,
+      "last_line": 269,
+      "sql_sha256": "446bff14384e89dbb27d4f14292e83ef864370b6af79307a94117196291164a1",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  regexp_like() does not support the \"global\" option"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 149,
+      "kind": "sql",
+      "first_line": 272,
+      "last_line": 272,
+      "sql_sha256": "897f14f14711b2d11498a5e8e7193825d9a445596031730647bd7d469c1caaf3",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 150,
+      "kind": "sql",
+      "first_line": 273,
+      "last_line": 273,
+      "sql_sha256": "317e04d15b5eb44174fb285780e2f62aa3589f708733074da056639e79d1c5bc",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 151,
+      "kind": "sql",
+      "first_line": 274,
+      "last_line": 274,
+      "sql_sha256": "ba952da67db8210fabc4b5fdc8dbc5ef0e558c11899351f3f07896b1478e8cc0",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 152,
+      "kind": "sql",
+      "first_line": 275,
+      "last_line": 275,
+      "sql_sha256": "93b2b368dd719af3b7b0ea8995fcb4ee047abacda571080b37934647462e265d",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 153,
+      "kind": "sql",
+      "first_line": 276,
+      "last_line": 276,
+      "sql_sha256": "06dd9d8c2c0e66ea6a405fff444462273d9a008df79fc04c15da20c128004f6e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 154,
+      "kind": "sql",
+      "first_line": 277,
+      "last_line": 277,
+      "sql_sha256": "b2793f21acdab01ba68147c1a18c1a3d1e5be8298cd5b1f32d241c64f80773aa",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 155,
+      "kind": "sql",
+      "first_line": 278,
+      "last_line": 278,
+      "sql_sha256": "dc4475cfad83fca0a6e51d5e252a69bd712386763af4a1018e5b764bf1436686",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 156,
+      "kind": "sql",
+      "first_line": 279,
+      "last_line": 279,
+      "sql_sha256": "fdb2a96d120248caa8f51f009192cabf9519ecc787f872fc805096a4305384c2",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 157,
+      "kind": "sql",
+      "first_line": 280,
+      "last_line": 280,
+      "sql_sha256": "588d74b054efc3dbd0bcafb08b517ef5799af41b7405cb99d83999b63614981e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 158,
+      "kind": "sql",
+      "first_line": 281,
+      "last_line": 281,
+      "sql_sha256": "43e43758447b337e887e4a4b0ae1e81d02bdcbdc1e08d5af83c2708698c25632",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 159,
+      "kind": "sql",
+      "first_line": 282,
+      "last_line": 282,
+      "sql_sha256": "4f54e4057636fa469959a81915c274635ea054d647011ff5158a0aef473ad876",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 160,
+      "kind": "sql",
+      "first_line": 283,
+      "last_line": 283,
+      "sql_sha256": "71e1a8f6b0d310cb76210a57f04fac7bff163a4cc31697bec0ceb1ef9cfcc157",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 161,
+      "kind": "sql",
+      "first_line": 284,
+      "last_line": 284,
+      "sql_sha256": "b445db03efdfb5002adff1cf7d20d6fdb9d4d4998569974de06b27f3dd239112",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 162,
+      "kind": "sql",
+      "first_line": 285,
+      "last_line": 285,
+      "sql_sha256": "36851f53df69b261897654258d26ddb2c2fb3bbdc28c88c959d1f9ddeca1dc5b",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 163,
+      "kind": "sql",
+      "first_line": 286,
+      "last_line": 286,
+      "sql_sha256": "a302b9f7a2858500f41bd3dcbfca6b7573110753e59884e83dca071364fd9c27",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 164,
+      "kind": "sql",
+      "first_line": 287,
+      "last_line": 287,
+      "sql_sha256": "16d776fbb9cf0f3683b6861210e413d24bb35ea8dbb6abab50dc73fbe5d1886e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 165,
+      "kind": "sql",
+      "first_line": 288,
+      "last_line": 288,
+      "sql_sha256": "8b834c339a8f421566836e696dfebf4d492888865331bcb304166734ebde3cbc",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 166,
+      "kind": "sql",
+      "first_line": 289,
+      "last_line": 289,
+      "sql_sha256": "26fe629fa7855c0ae512543358cf60e9ffebe29bd22aa76feb97330930b2bca7",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 167,
+      "kind": "sql",
+      "first_line": 290,
+      "last_line": 290,
+      "sql_sha256": "d80c3cc71bfd4e959a07d00926c4cb16849c5520d791ab325d86538b8cea621a",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 168,
+      "kind": "sql",
+      "first_line": 292,
+      "last_line": 292,
+      "sql_sha256": "21c0b5fc5f6b020a8b710344ddcbbf2b03e7d6da9e941cb5e263f1d428ed563a",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 169,
+      "kind": "sql",
+      "first_line": 294,
+      "last_line": 294,
+      "sql_sha256": "2653b363b4f950f2c8a9ffd899baca6da09e2708450f887f4aa5edcc2d7d950d",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"start\": 0"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 170,
+      "kind": "sql",
+      "first_line": 295,
+      "last_line": 295,
+      "sql_sha256": "8e7f6373edd4135eaff91f99e7cbc96a066fb73cac32401f0c5b8f9338826550",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"n\": 0"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 171,
+      "kind": "sql",
+      "first_line": 296,
+      "last_line": 296,
+      "sql_sha256": "6fe2a75fb897705372874722ae79aac3e08a002a0737570a9ce620475f848f49",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"endoption\": -1"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 172,
+      "kind": "sql",
+      "first_line": 297,
+      "last_line": 297,
+      "sql_sha256": "6e14456b6e9ca07e53462b67ce64a45eaf02eb13abbfcbb3cdf766659f0b99b7",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"endoption\": 2"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 173,
+      "kind": "sql",
+      "first_line": 298,
+      "last_line": 298,
+      "sql_sha256": "a3f7b183268ed9de00f6905328bb740246e6bd4fd1f8c5fbe6a02b6b4854f83d",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  regexp_instr() does not support the \"global\" option"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 174,
+      "kind": "sql",
+      "first_line": 299,
+      "last_line": 299,
+      "sql_sha256": "793f53b94d571d2058704f21df6035945dc287370a84fb56bd1986669ff3e42a",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"subexpr\": -1"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 175,
+      "kind": "sql",
+      "first_line": 302,
+      "last_line": 302,
+      "sql_sha256": "f8f777dcf6e8c95141e96cd06fd61fab4ea8d44f3f2a185015f8e2c2de81d1d5",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 176,
+      "kind": "sql",
+      "first_line": 303,
+      "last_line": 303,
+      "sql_sha256": "ef7936bf301fea26870466346b347c37e78f058d4c1a1001555079a1ca472d42",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 177,
+      "kind": "sql",
+      "first_line": 304,
+      "last_line": 304,
+      "sql_sha256": "042aecb00a7033cd13132bace70b2b26be4b11b5ca2af81a2b05baa48cc91fc6",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 178,
+      "kind": "sql",
+      "first_line": 305,
+      "last_line": 305,
+      "sql_sha256": "fc3905bcb44b8536e8ba31adfa697ed01a7c491f90389f1d2a15ad6951e8c217",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 179,
+      "kind": "sql",
+      "first_line": 306,
+      "last_line": 306,
+      "sql_sha256": "f3476fcde9c32d7a8901c1484a65f087441ff2bd5910f60bdad1cf24f733bdbf",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 180,
+      "kind": "sql",
+      "first_line": 307,
+      "last_line": 307,
+      "sql_sha256": "1b92e2b0dc57635fa26f6788a150f7294919868144ca5600df63c4496f10f2ce",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 181,
+      "kind": "sql",
+      "first_line": 308,
+      "last_line": 308,
+      "sql_sha256": "3490c1ce92ee487d7b1dd83723af9d18f2115b1f3a583943f84b19e5d1f86af4",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 182,
+      "kind": "sql",
+      "first_line": 309,
+      "last_line": 309,
+      "sql_sha256": "ec67af408fa462a2873f6e5ad03f1431cb87d927a929ec5ebea2cc747212412e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 183,
+      "kind": "sql",
+      "first_line": 310,
+      "last_line": 310,
+      "sql_sha256": "dd737731b9e6f2faa07cac5a2b016a28d87d1d0011224ccc3ca4e84906fdfb5d",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 184,
+      "kind": "sql",
+      "first_line": 311,
+      "last_line": 311,
+      "sql_sha256": "d8f6bfe4dbf46399afb416ad0fbd2d987e3d32f9b9b4956f9e2f04257bb59e65",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 185,
+      "kind": "sql",
+      "first_line": 312,
+      "last_line": 312,
+      "sql_sha256": "c249b5a9aeb2dd4a08c69d47c3bf588f932e49b9edb3e0a64781fc2b8ada8607",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 186,
+      "kind": "sql",
+      "first_line": 313,
+      "last_line": 313,
+      "sql_sha256": "47318536efd97c6256c4f9f256cb613ef598b93642d77c29f99c787274c3c37c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 187,
+      "kind": "sql",
+      "first_line": 314,
+      "last_line": 314,
+      "sql_sha256": "ed5ae20734d86f7d631fe36d63c1bbf1a42c5ea2373f22dedc9b92e735d939dc",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 188,
+      "kind": "sql",
+      "first_line": 316,
+      "last_line": 316,
+      "sql_sha256": "f31164da9bc228a5ac9448abb2c15f57e73605ed317055f527e410c0a9f54d2f",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 189,
+      "kind": "sql",
+      "first_line": 318,
+      "last_line": 318,
+      "sql_sha256": "68c91224e1f7c561d2448a388b85efa6c0e301bea74988beee1628c2f52b717c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"start\": 0"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 190,
+      "kind": "sql",
+      "first_line": 319,
+      "last_line": 319,
+      "sql_sha256": "212727f2ef35384141117632294f04d3f233d96c97608a7ec7e54fd963c79ae8",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"n\": 0"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 191,
+      "kind": "sql",
+      "first_line": 320,
+      "last_line": 320,
+      "sql_sha256": "38e3e4bc0624f3ddfe2a1c267ffe60fa849669e2a66cbb4c0b0a7927549f7d6c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  regexp_substr() does not support the \"global\" option"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 192,
+      "kind": "sql",
+      "first_line": 321,
+      "last_line": 321,
+      "sql_sha256": "0453657a1937a756790fe70ac245042fd7bd939f8aa29927fe1c67b820a5015e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid value for parameter \"subexpr\": -1"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 193,
+      "kind": "display",
+      "first_line": 324,
+      "last_line": 324,
+      "sql_sha256": "23eb59818bcb041716751923c152a98641a7d318efb0c927188231149a9af335",
+      "feature_indicators": [
+        "psql_display"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 194,
+      "kind": "sql",
+      "first_line": 327,
+      "last_line": 327,
+      "sql_sha256": "372cb3a59d2580e75dee2e1751867e5ed8df4af58767efc219dcba14f932ab67",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 195,
+      "kind": "sql",
+      "first_line": 330,
+      "last_line": 330,
+      "sql_sha256": "a54f1abd43a2d01cea1213ce233db3740bc2b956a76789c128dc74a1f5a4c4ca",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 196,
+      "kind": "sql",
+      "first_line": 333,
+      "last_line": 333,
+      "sql_sha256": "af1f8c871491c55ec6bdace47a397b2e50c20296f2e19a080ed3659b3e5d6c57",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 197,
+      "kind": "sql",
+      "first_line": 336,
+      "last_line": 336,
+      "sql_sha256": "ee20dc9197a2230d3e22091c6e88992823a0ed1ad5a88375494d7b669ca7576c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 198,
+      "kind": "sql",
+      "first_line": 338,
+      "last_line": 338,
+      "sql_sha256": "cdae8cf14ddc80af6af5b872d9ef51eb1149abe0d09dcd0a48405bad3d85e901",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 199,
+      "kind": "sql",
+      "first_line": 340,
+      "last_line": 340,
+      "sql_sha256": "d28af7d370aad8831b0d2bb70c59fca2c15aeb60ac13e4fb87de410c8bb5c83e",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 200,
+      "kind": "sql",
+      "first_line": 343,
+      "last_line": 343,
+      "sql_sha256": "eb78fc5c257846c35c3d3dfe7c2cbc2390f1eaaec2b70ca39bd32e4cd2e59711",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 201,
+      "kind": "sql",
+      "first_line": 346,
+      "last_line": 346,
+      "sql_sha256": "4cbfc763f41f4f7787fd95cbdd47a038dd8140ab8d8ab0609fdcc06d0a111642",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 202,
+      "kind": "sql",
+      "first_line": 347,
+      "last_line": 347,
+      "sql_sha256": "92287c1dd9eba97e02b4f23b8b07f0341ead030ae201176dbbd36b56bf16dafa",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 203,
+      "kind": "sql",
+      "first_line": 348,
+      "last_line": 348,
+      "sql_sha256": "91e5dca5c2a455db487077c5e942620e4315cade6acf95826571f31ba69485c6",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 204,
+      "kind": "sql",
+      "first_line": 349,
+      "last_line": 349,
+      "sql_sha256": "467699daa5cce15fd23653a1b8202d4b4c36373ef09e0fad46c45db66865bc06",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 205,
+      "kind": "sql",
+      "first_line": 350,
+      "last_line": 350,
+      "sql_sha256": "4c35ff48c687e2a5b09b37b298a3a276947446c1cc2e0aa824638bd4cffdf659",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 206,
+      "kind": "sql",
+      "first_line": 353,
+      "last_line": 353,
+      "sql_sha256": "5423a5575e107e6ecff64a5463ba333113e7d9e37cbcdf35a2b3b346b89ab07c",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid regular expression option: \"z\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 207,
+      "kind": "sql",
+      "first_line": 354,
+      "last_line": 354,
+      "sql_sha256": "87c8cefec47a66e1c977ee9c761ac34821105a4f2775e8d19a185f04dbe9cec3",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid regular expression: parentheses () not balanced"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 208,
+      "kind": "sql",
+      "first_line": 355,
+      "last_line": 355,
+      "sql_sha256": "7879af171a9e883f77d09b44f48be1e3fa975b7088d96dece7906823054e72d2",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid regular expression: invalid repetition count(s)"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 209,
+      "kind": "sql",
+      "first_line": 358,
+      "last_line": 358,
+      "sql_sha256": "82f6b40a1e67fbde99fbc5c5f206a332df2c640b9e7655e9c8923ab6f187086a",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 210,
+      "kind": "sql",
+      "first_line": 359,
+      "last_line": 359,
+      "sql_sha256": "5339cdfae8ba92d80db4f99c3cd854b3ccfeb45e2a3472cd5af0f41da205015a",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 211,
+      "kind": "sql",
+      "first_line": 361,
+      "last_line": 361,
+      "sql_sha256": "097f0906a74948da4345c08bf309d0f61fd2691f1f0fcab58aec79d7e3b0348d",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 212,
+      "kind": "sql",
+      "first_line": 362,
+      "last_line": 362,
+      "sql_sha256": "af98ca70a7f0fe6569c05e0db3240a918d1d62ab3c46cfba0abc97454dec2ad7",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 213,
+      "kind": "sql",
+      "first_line": 363,
+      "last_line": 363,
+      "sql_sha256": "15d6cc2307f2280b8ae28fa71c11da013fa6f1ce7817436ccb91f3544638f78b",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 214,
+      "kind": "sql",
+      "first_line": 364,
+      "last_line": 364,
+      "sql_sha256": "abb7aaf14c12ba5ad10f2b6c0f25d3630fd082e1da696713bae1da37d054d068",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 215,
+      "kind": "sql",
+      "first_line": 366,
+      "last_line": 366,
+      "sql_sha256": "182b9ca280f9d07fff480b772fffb8334c1534589a9b7532a99ffb107106666d",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 216,
+      "kind": "sql",
+      "first_line": 367,
+      "last_line": 367,
+      "sql_sha256": "5edcba33bf95194e21ae835f42d085d46908f59aca86f0cbc297fc0f82593b55",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 217,
+      "kind": "sql",
+      "first_line": 369,
+      "last_line": 369,
+      "sql_sha256": "414b2703f51f9680c165424f15f9dc6a027725c26e301145278bb9486fecc1f7",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 218,
+      "kind": "sql",
+      "first_line": 370,
+      "last_line": 370,
+      "sql_sha256": "a68377b72a4acdc289e3b5a8f8144f222e16bb3c3ec4f31e83a5c472fc534572",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 219,
+      "kind": "sql",
+      "first_line": 372,
+      "last_line": 372,
+      "sql_sha256": "eecc67a76968d92d5642438d50d0f0ed2ccf7a754e6bce90b4af0c91142c25df",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 220,
+      "kind": "sql",
+      "first_line": 373,
+      "last_line": 373,
+      "sql_sha256": "87bdf5afd0df28e10d5457cd639e9c5cd13ea5227ce24e8c79942c01e695e276",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 221,
+      "kind": "sql",
+      "first_line": 374,
+      "last_line": 374,
+      "sql_sha256": "ff507a1842fb97b4abbad8d329beedf08d3f6af153e4e5d0a6b6486c897f45bb",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 222,
+      "kind": "sql",
+      "first_line": 375,
+      "last_line": 375,
+      "sql_sha256": "ed89e71687ce44e841d3e233493589cf1da9e393773433d6b3f24d80e0808b19",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 223,
+      "kind": "sql",
+      "first_line": 376,
+      "last_line": 376,
+      "sql_sha256": "b7c08a2da5eb71aeac32f5eaf09b2313057c951f11823f5dc8920c10ab298040",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 224,
+      "kind": "sql",
+      "first_line": 377,
+      "last_line": 377,
+      "sql_sha256": "25f331cfc80261e37321d8b08e64dc36b15129ebc208cd0989ca6833425f9548",
+      "feature_indicators": [
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 225,
+      "kind": "sql",
+      "first_line": 379,
+      "last_line": 379,
+      "sql_sha256": "81438a21c3370109f8399ea70459c31e145d91a3b85cfd2c1baac3e810745b5f",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid regular expression option: \"z\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 226,
+      "kind": "sql",
+      "first_line": 380,
+      "last_line": 380,
+      "sql_sha256": "e83c3253fb65e019f028603fd2b49155e4be21ebcf969bcb95d1c299bf440922",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid regular expression option: \"z\""
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 227,
+      "kind": "sql",
+      "first_line": 382,
+      "last_line": 382,
+      "sql_sha256": "af1e6fdce008c0deef723439895bc5495e23a717dde257ea6b099df420f98aea",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  regexp_split_to_table() does not support the \"global\" option"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 228,
+      "kind": "sql",
+      "first_line": 383,
+      "last_line": 383,
+      "sql_sha256": "4cd5c7bfc21d148e5fdb57dee470f9544302347f144cc8e902bfe6934e5de666",
+      "feature_indicators": [
+        "escape_or_unicode_literals",
+        "regex_or_similar"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  regexp_split_to_array() does not support the \"global\" option"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 229,
+      "kind": "display",
+      "first_line": 386,
+      "last_line": 386,
+      "sql_sha256": "829f439c64b11189946e9fa4d5cd99e51fc2b364faf15a6851f0f27566093213",
+      "feature_indicators": [
+        "psql_display"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 230,
+      "kind": "sql",
+      "first_line": 389,
+      "last_line": 389,
+      "sql_sha256": "e8f071cf1605eff9f3edd7ac1031be4ece595045e808f803660da13051aa31df",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 231,
+      "kind": "sql",
+      "first_line": 391,
+      "last_line": 391,
+      "sql_sha256": "2065b3b3330fefedfa3025da0c03378df68d5b1de847a51aedc8d7504a7a7936",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 232,
+      "kind": "sql",
+      "first_line": 393,
+      "last_line": 393,
+      "sql_sha256": "cd976458a5290fe54be68431b1509861ba9927fc0ec389686f6f7a922c11290f",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 233,
+      "kind": "sql",
+      "first_line": 394,
+      "last_line": 394,
+      "sql_sha256": "0fb8f57668a8b43c2b7d1eec52fda52092d2aeb714738785a42784d3a0970ee0",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 234,
+      "kind": "sql",
+      "first_line": 395,
+      "last_line": 395,
+      "sql_sha256": "b471afaf6d401f48e30135bff68744109b4f3a5f432daed5201bbfb6b3a1aa36",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 235,
+      "kind": "sql",
+      "first_line": 396,
+      "last_line": 396,
+      "sql_sha256": "440d89fe01041ae96176f0a8bfef524d121b42b050db590c1efdb70c6804be17",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 236,
+      "kind": "sql",
+      "first_line": 397,
+      "last_line": 397,
+      "sql_sha256": "429e18f65b3f44dd4568d5baf312a5881eb70a847023f75e67721a83cbd69678",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 237,
+      "kind": "sql",
+      "first_line": 400,
+      "last_line": 400,
+      "sql_sha256": "2c09b048c91d2e338b2c2a7112032c3cb596d0ef5af059f88b2609548711f8a2",
+      "feature_indicators": [],
+      "editing_functions": [
+        "overlay"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_400"
+      ]
+    },
+    {
+      "unit": 238,
+      "kind": "sql",
+      "first_line": 402,
+      "last_line": 402,
+      "sql_sha256": "403831794b131a0d492814dd4ca5315a6c92190afa9c8c2a2eddf20c09fa1a79",
+      "feature_indicators": [],
+      "editing_functions": [
+        "overlay"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_402"
+      ]
+    },
+    {
+      "unit": 239,
+      "kind": "sql",
+      "first_line": 404,
+      "last_line": 404,
+      "sql_sha256": "4e39c8dbb62ade460ccf3238a52745fc133ce472dbba07dcd29e20ba56380a33",
+      "feature_indicators": [],
+      "editing_functions": [
+        "overlay"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_404"
+      ]
+    },
+    {
+      "unit": 240,
+      "kind": "sql",
+      "first_line": 406,
+      "last_line": 406,
+      "sql_sha256": "d9e0b2d3b194d8ba513f743c441b150adc54557a929e513751c653dc2a99059d",
+      "feature_indicators": [],
+      "editing_functions": [
+        "overlay"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_406"
+      ]
+    },
+    {
+      "unit": 241,
+      "kind": "sql",
+      "first_line": 415,
+      "last_line": 415,
+      "sql_sha256": "dad69ab9e3790c7c15e0011d037e82d07046877ce22f1019a87784031eb148b9",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_415"
+      ]
+    },
+    {
+      "unit": 242,
+      "kind": "sql",
+      "first_line": 416,
+      "last_line": 416,
+      "sql_sha256": "5671b3c015bc91a647e02c614206f207e068c96a5a6dbbcee411118d21bca9bf",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_416"
+      ]
+    },
+    {
+      "unit": 243,
+      "kind": "sql",
+      "first_line": 418,
+      "last_line": 418,
+      "sql_sha256": "3da69312f99d4038f318e1056fa785c6f7e5f4a90d179bf81178a16140ac56a3",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_418"
+      ]
+    },
+    {
+      "unit": 244,
+      "kind": "sql",
+      "first_line": 419,
+      "last_line": 419,
+      "sql_sha256": "e7989c3b91984272b8362d556913c86e9727dbd32ab2f9659e3d0b1420be3610",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_419"
+      ]
+    },
+    {
+      "unit": 245,
+      "kind": "sql",
+      "first_line": 421,
+      "last_line": 421,
+      "sql_sha256": "79c6da0d37937e3d0906ae15f449f0ab98677181fc86c5ca259dc1aa56af0f6f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_421"
+      ]
+    },
+    {
+      "unit": 246,
+      "kind": "sql",
+      "first_line": 422,
+      "last_line": 422,
+      "sql_sha256": "d154ef1687f4d313cb89fb08dd6ef467212e212d5a1460e7cc2b6d5401bb7155",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_422"
+      ]
+    },
+    {
+      "unit": 247,
+      "kind": "sql",
+      "first_line": 424,
+      "last_line": 424,
+      "sql_sha256": "a81e60448849da6e61f5b71ae421f5d14e9a81f505853bee7bf452bd2f23c72b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_424"
+      ]
+    },
+    {
+      "unit": 248,
+      "kind": "sql",
+      "first_line": 425,
+      "last_line": 425,
+      "sql_sha256": "87e89cda24f17815574b02f973bff980279e214ceb4dbfc069c0394312ad517d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_425"
+      ]
+    },
+    {
+      "unit": 249,
+      "kind": "sql",
+      "first_line": 427,
+      "last_line": 427,
+      "sql_sha256": "13a3294f03d6ea9eee9b3843f6ab7dcd2afdd672bbcaef6a440ad42970c71d47",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_427"
+      ]
+    },
+    {
+      "unit": 250,
+      "kind": "sql",
+      "first_line": 428,
+      "last_line": 428,
+      "sql_sha256": "5872a57be043629a6dc9518c8a8d646261d63d5bfc0fb06dedc68e918ca74928",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_428"
+      ]
+    },
+    {
+      "unit": 251,
+      "kind": "sql",
+      "first_line": 430,
+      "last_line": 430,
+      "sql_sha256": "b8e30329dc3dddeaa2279699e6e860b4aa8e6a64c0d39c0c6b836cc758be4e3e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_430"
+      ]
+    },
+    {
+      "unit": 252,
+      "kind": "sql",
+      "first_line": 431,
+      "last_line": 431,
+      "sql_sha256": "7a073332a8dba0e5e0528bf97e9ae12f434a0f21f9ab3d52fa7e4db419ccca95",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_431"
+      ]
+    },
+    {
+      "unit": 253,
+      "kind": "sql",
+      "first_line": 433,
+      "last_line": 433,
+      "sql_sha256": "02f5a3fe97e0dd48c72e45fd88553638fb4c26001dd8df8b28a5e2c4c8e3cde4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_433"
+      ]
+    },
+    {
+      "unit": 254,
+      "kind": "sql",
+      "first_line": 434,
+      "last_line": 434,
+      "sql_sha256": "874cacce36cc092e8ded62a898b80392fbf8cb9955b4c33f40bc7775aaa1a7b4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_434"
+      ]
+    },
+    {
+      "unit": 255,
+      "kind": "sql",
+      "first_line": 436,
+      "last_line": 436,
+      "sql_sha256": "e4ca762b54916aa88fa9cce097ef30b84bf0d63a4d18d1ec78f668a4890d1d7c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 256,
+      "kind": "sql",
+      "first_line": 437,
+      "last_line": 437,
+      "sql_sha256": "8186cb3a2e17bf1dd7df3acd5d10da389150118beaa8c35410896843854dfd8c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 257,
+      "kind": "sql",
+      "first_line": 439,
+      "last_line": 439,
+      "sql_sha256": "2acc1803991d59d7c72933344fde6a6e8d49e7ffaebffc256c2927317291cb6a",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 258,
+      "kind": "sql",
+      "first_line": 440,
+      "last_line": 440,
+      "sql_sha256": "dafc383b87d4cd76433e7ce8e0b5c9086f5445e376dd1bf1eb4e4b5c47537a83",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 259,
+      "kind": "sql",
+      "first_line": 443,
+      "last_line": 443,
+      "sql_sha256": "a48238f67d088629fb00b776ed5b9ab40ced62695670de5bb85a94a91d30cf1e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_443"
+      ]
+    },
+    {
+      "unit": 260,
+      "kind": "sql",
+      "first_line": 444,
+      "last_line": 444,
+      "sql_sha256": "f09ec02db613dc32d5e648f6e081ef20351aa44a213453ac1eec99dee0808887",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_444"
+      ]
+    },
+    {
+      "unit": 261,
+      "kind": "sql",
+      "first_line": 446,
+      "last_line": 446,
+      "sql_sha256": "cb9a28d6dcdc2855001920423ef5ae4a40c97ea09e4e6557b7029d93da716c52",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_446"
+      ]
+    },
+    {
+      "unit": 262,
+      "kind": "sql",
+      "first_line": 447,
+      "last_line": 447,
+      "sql_sha256": "e109bd6e9692aecaa6efaf0c2a465c4835be93cd01b52f1a16dc4624af2ccf74",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_447"
+      ]
+    },
+    {
+      "unit": 263,
+      "kind": "sql",
+      "first_line": 451,
+      "last_line": 451,
+      "sql_sha256": "1720ee9b24f266a70d35f17eef631d4d5dbda54495c9cc48e689e7269a92333f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_451"
+      ]
+    },
+    {
+      "unit": 264,
+      "kind": "sql",
+      "first_line": 452,
+      "last_line": 452,
+      "sql_sha256": "1624ff602c844509ec387981ea8a92eaa18f43f63177ea01f09f1c555c39e733",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_452"
+      ]
+    },
+    {
+      "unit": 265,
+      "kind": "sql",
+      "first_line": 454,
+      "last_line": 454,
+      "sql_sha256": "4244a636d4f22d188cc935695e4a15d01287b2b375af4611732905345113dbbf",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_454"
+      ]
+    },
+    {
+      "unit": 266,
+      "kind": "sql",
+      "first_line": 455,
+      "last_line": 455,
+      "sql_sha256": "268c00c27f2405744ce36c0aad70741fd2c0625e4260c70a348b2ae8825cac9b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_455"
+      ]
+    },
+    {
+      "unit": 267,
+      "kind": "sql",
+      "first_line": 457,
+      "last_line": 457,
+      "sql_sha256": "d069c9daeb50eff9a2f63c1bf699ea2a7faddf64ee3895edf57247462a7b3903",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_457"
+      ]
+    },
+    {
+      "unit": 268,
+      "kind": "sql",
+      "first_line": 458,
+      "last_line": 458,
+      "sql_sha256": "885eeaf51a42862e3c81ea89aa184928b2e6e46777cd47b41c5a17c64b2f442f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_458"
+      ]
+    },
+    {
+      "unit": 269,
+      "kind": "sql",
+      "first_line": 460,
+      "last_line": 460,
+      "sql_sha256": "a5789baf69d2084734c8c1aa4f3d18191f2cb4bef34f13690438d5d6eed5f6e0",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_460"
+      ]
+    },
+    {
+      "unit": 270,
+      "kind": "sql",
+      "first_line": 461,
+      "last_line": 461,
+      "sql_sha256": "9888ca85ae348bd8954672e6b9dfb3201a14b01a2ef1d8dca4f2926ba4cd5f79",
+      "feature_indicators": [
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_461"
+      ]
+    },
+    {
+      "unit": 271,
+      "kind": "sql",
+      "first_line": 463,
+      "last_line": 463,
+      "sql_sha256": "b07e807954bc46457810da415bc154a5c922d63855416a8bbb99786253830b30",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_463"
+      ]
+    },
+    {
+      "unit": 272,
+      "kind": "sql",
+      "first_line": 464,
+      "last_line": 464,
+      "sql_sha256": "36cc9adb9d95f2aadab98d46c5346162bfa661fdbf435ade8f44e0e83eb7afa4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_464"
+      ]
+    },
+    {
+      "unit": 273,
+      "kind": "sql",
+      "first_line": 466,
+      "last_line": 466,
+      "sql_sha256": "9194c09348cdd27b505d63fd98be5a8f7601cdb462dc65bb7b3207b40d171669",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_466"
+      ]
+    },
+    {
+      "unit": 274,
+      "kind": "sql",
+      "first_line": 467,
+      "last_line": 467,
+      "sql_sha256": "fbc337d0e573e1d442f86fd197cc7c719fc185fb360a30730742ab1df869fc08",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_467"
+      ]
+    },
+    {
+      "unit": 275,
+      "kind": "sql",
+      "first_line": 469,
+      "last_line": 469,
+      "sql_sha256": "90b4d30a60d187e8045207daa6707cb45f612f08e4b6caec331e612057507f38",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_469"
+      ]
+    },
+    {
+      "unit": 276,
+      "kind": "sql",
+      "first_line": 470,
+      "last_line": 470,
+      "sql_sha256": "1818933b1f794534117e7c1b256fce91ca370541459d9f84b34c8be5214411ed",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_470"
+      ]
+    },
+    {
+      "unit": 277,
+      "kind": "sql",
+      "first_line": 472,
+      "last_line": 472,
+      "sql_sha256": "1ba24f67b2c1bf9cc453a7ba95469a1720fc85aeb1782c1078880869257e47a2",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_472"
+      ]
+    },
+    {
+      "unit": 278,
+      "kind": "sql",
+      "first_line": 473,
+      "last_line": 473,
+      "sql_sha256": "7b3a5f66be21c87047d190c406f4e8e5f26ad964763d779c0d54083364c13912",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_473"
+      ]
+    },
+    {
+      "unit": 279,
+      "kind": "sql",
+      "first_line": 475,
+      "last_line": 475,
+      "sql_sha256": "f2846e277fd418bcec68a2aedec0c82f5931a7f0d2dce49825431169aaffdf1a",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 280,
+      "kind": "sql",
+      "first_line": 476,
+      "last_line": 476,
+      "sql_sha256": "f308c0680c0fc5bf995a327782a37ea3bde4a6d03ae75f1a2dabb99a1b63ca32",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 281,
+      "kind": "sql",
+      "first_line": 479,
+      "last_line": 479,
+      "sql_sha256": "9033c446e552f0f17f9d63878946330ba552c59deac9823364c1a741c0056230",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_479"
+      ]
+    },
+    {
+      "unit": 282,
+      "kind": "sql",
+      "first_line": 480,
+      "last_line": 480,
+      "sql_sha256": "91ba5e1c2845f4b1ac97b61c8116023a144b7205551e52552cdadd629fa37597",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_480"
+      ]
+    },
+    {
+      "unit": 283,
+      "kind": "sql",
+      "first_line": 482,
+      "last_line": 482,
+      "sql_sha256": "af46b7b0a9247d73f33a29254e65b5599a01a2807423644f11b28b9060a74fd9",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_482"
+      ]
+    },
+    {
+      "unit": 284,
+      "kind": "sql",
+      "first_line": 483,
+      "last_line": 483,
+      "sql_sha256": "75668d80079390674ef5d7b1923938664e48cc6ba42c33ef8970ac8b21c485f6",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_483"
+      ]
+    },
+    {
+      "unit": 285,
+      "kind": "sql",
+      "first_line": 485,
+      "last_line": 485,
+      "sql_sha256": "2ac56e20c5b689c3ec295da9e41d20db77ed0e15773eda010ac29770a8ca8b25",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_485"
+      ]
+    },
+    {
+      "unit": 286,
+      "kind": "sql",
+      "first_line": 486,
+      "last_line": 486,
+      "sql_sha256": "433ecebc7bd930f9972231689a2daccbf759839eddd131fcae5fdcfe8faf1447",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_486"
+      ]
+    },
+    {
+      "unit": 287,
+      "kind": "sql",
+      "first_line": 488,
+      "last_line": 488,
+      "sql_sha256": "583b96a390f27963c290920c7e0534829e275f1a956b174710e31c17b5221f6a",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_488"
+      ]
+    },
+    {
+      "unit": 288,
+      "kind": "sql",
+      "first_line": 489,
+      "last_line": 489,
+      "sql_sha256": "32830f6e756b33b8dd6a85579bc615a1e4b5cf2094e1b96cd2c775498c119611",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_489"
+      ]
+    },
+    {
+      "unit": 289,
+      "kind": "sql",
+      "first_line": 491,
+      "last_line": 491,
+      "sql_sha256": "7812f5650e51ed54a69e54e29374e2fc4f38d90003257ec29c04ae2b0e864d52",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_491"
+      ]
+    },
+    {
+      "unit": 290,
+      "kind": "sql",
+      "first_line": 492,
+      "last_line": 492,
+      "sql_sha256": "41d8fe68f595df78052a533a20085975749d22948c429181f62e55f439c3905e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_492"
+      ]
+    },
+    {
+      "unit": 291,
+      "kind": "sql",
+      "first_line": 500,
+      "last_line": 500,
+      "sql_sha256": "c220d2180abb1875f69a878fdf4b5490977c59ec04e9092a0d0e2d8357ce2b5a",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_500"
+      ]
+    },
+    {
+      "unit": 292,
+      "kind": "sql",
+      "first_line": 501,
+      "last_line": 501,
+      "sql_sha256": "a7d91c383307643c0895c2082c632a00882fcea5cec997fc786d6e9d4d90601c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_501"
+      ]
+    },
+    {
+      "unit": 293,
+      "kind": "sql",
+      "first_line": 503,
+      "last_line": 503,
+      "sql_sha256": "0943fd1df2b92d9757bf7c6a98d864f3fa49e0dd16aaa6c5c983a487a21c4260",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_503"
+      ]
+    },
+    {
+      "unit": 294,
+      "kind": "sql",
+      "first_line": 504,
+      "last_line": 504,
+      "sql_sha256": "1c452534bee504cc5c5341d552e55ee577bc4ad37f0d5e64673d0cc0589bc3dc",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_504"
+      ]
+    },
+    {
+      "unit": 295,
+      "kind": "sql",
+      "first_line": 506,
+      "last_line": 506,
+      "sql_sha256": "a9228e3586f44de7ef071f79b12200c6d092447e5aa9e89f6ec9bd89edd62c44",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_506"
+      ]
+    },
+    {
+      "unit": 296,
+      "kind": "sql",
+      "first_line": 507,
+      "last_line": 507,
+      "sql_sha256": "0ee6e47be6c6669f19510194f33b7620c71c6a6acaf297520d3874ae282f1931",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_507"
+      ]
+    },
+    {
+      "unit": 297,
+      "kind": "sql",
+      "first_line": 509,
+      "last_line": 509,
+      "sql_sha256": "a7bc5390e5820d8a60212e7a9a5c971fc4ea7d50c0d06641d1e2b37594c8b595",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_509"
+      ]
+    },
+    {
+      "unit": 298,
+      "kind": "sql",
+      "first_line": 510,
+      "last_line": 510,
+      "sql_sha256": "559ba03e9bde05b38c06ff588cc68ea8e92590c4b52c44e7b56078078ebf7797",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_510"
+      ]
+    },
+    {
+      "unit": 299,
+      "kind": "sql",
+      "first_line": 512,
+      "last_line": 512,
+      "sql_sha256": "29040a6790e0e22247b950ca8381372715e2c8aaa6bd6244dbd7a80c233e7489",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 300,
+      "kind": "sql",
+      "first_line": 513,
+      "last_line": 513,
+      "sql_sha256": "8431f71428af0c9135ffc2f92a56dcc9d108fe94ebcac2550b6c2e9dddcba384",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 301,
+      "kind": "sql",
+      "first_line": 519,
+      "last_line": 519,
+      "sql_sha256": "225bd63ac14e7301325673804bb2aa81f24382c3ac5ca1134ac4ee2bcd40cbdb",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_519"
+      ]
+    },
+    {
+      "unit": 302,
+      "kind": "sql",
+      "first_line": 520,
+      "last_line": 520,
+      "sql_sha256": "cb7d6a1100d52a77e1a69443b1de78eefc3c828d3a64d77be6b9480be727cb30",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_520"
+      ]
+    },
+    {
+      "unit": 303,
+      "kind": "sql",
+      "first_line": 522,
+      "last_line": 522,
+      "sql_sha256": "809b09e885d85b3f8f2ecca6ff25095dfe8b3c3a5ffebc01adcfeff504504254",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_522"
+      ]
+    },
+    {
+      "unit": 304,
+      "kind": "sql",
+      "first_line": 523,
+      "last_line": 523,
+      "sql_sha256": "440da7707da8d2cae3cdb4031cb929f366ea6f590ba8f43372a9842e964aafd5",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_523"
+      ]
+    },
+    {
+      "unit": 305,
+      "kind": "sql",
+      "first_line": 525,
+      "last_line": 525,
+      "sql_sha256": "91de769df27cac8e2a1442dbfbd3e9bf63d2de3f159776f191be5f858a4fa9cc",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_pattern_525"
+      ]
+    },
+    {
+      "unit": 306,
+      "kind": "sql",
+      "first_line": 532,
+      "last_line": 532,
+      "sql_sha256": "75fc7f773c16bbb286d0412f6eb6e9e765c5a2993c06e204d66e45a7f5449346",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 307,
+      "kind": "sql",
+      "first_line": 533,
+      "last_line": 533,
+      "sql_sha256": "02d97073d9bbc11b01e14d6d8e1aebe07b96a2577af008e8315b4137c4d715ac",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 308,
+      "kind": "sql",
+      "first_line": 535,
+      "last_line": 535,
+      "sql_sha256": "12f1b27ab19d4a51862f75029c44914caa2a92a1865a6abbf5dfa0f259a362ea",
+      "feature_indicators": [
+        "bytea_functions",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 309,
+      "kind": "sql",
+      "first_line": 536,
+      "last_line": 536,
+      "sql_sha256": "db5f3fea82c9415f9835a325e747059092437a6424888a97090ae72cc98aaed2",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 310,
+      "kind": "sql",
+      "first_line": 538,
+      "last_line": 538,
+      "sql_sha256": "1d8101c507e01d1bb940cc3b438ef7456462611f4e03b623b97dc8ab79525b13",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 311,
+      "kind": "sql",
+      "first_line": 546,
+      "last_line": 546,
+      "sql_sha256": "8d25222ef61e520ed0bae834f7320289410afcb51ccabc082f3d2c02f101ae66",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_concat_546"
+      ]
+    },
+    {
+      "unit": 312,
+      "kind": "sql",
+      "first_line": 548,
+      "last_line": 548,
+      "sql_sha256": "dc82aef2a50dd10626fa8bffee14bfba52840b45dd08ba049c15a3f20239661a",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_concat_548"
+      ]
+    },
+    {
+      "unit": 313,
+      "kind": "sql",
+      "first_line": 550,
+      "last_line": 550,
+      "sql_sha256": "340f12d80c40b462303b83a87b716cd886d227e36b6726d94416bb53c49c9e3b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_concat_550"
+      ]
+    },
+    {
+      "unit": 314,
+      "kind": "sql",
+      "first_line": 552,
+      "last_line": 552,
+      "sql_sha256": "f04501e29f119f80a4cec86f2f7453e74f7b04c2c02ebcf2847d3af105ac1cf5",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_concat_552"
+      ]
+    },
+    {
+      "unit": 315,
+      "kind": "sql",
+      "first_line": 554,
+      "last_line": 554,
+      "sql_sha256": "a7cc0e0f00da33427e9ec1cd26bc1adba0cccb6048033221b07248fddd547bdf",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_concat_554"
+      ]
+    },
+    {
+      "unit": 316,
+      "kind": "sql",
+      "first_line": 559,
+      "last_line": 559,
+      "sql_sha256": "0facae3fd77c2b65d4ed18fe38914b79fc275ba709a9cf3fb96d28658286cb9b",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 317,
+      "kind": "sql",
+      "first_line": 561,
+      "last_line": 561,
+      "sql_sha256": "b7d663a0bc0564c0ab5895558d16d2bd44c6999391a4670d94edd8a867fa25a1",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 318,
+      "kind": "sql",
+      "first_line": 562,
+      "last_line": 562,
+      "sql_sha256": "c2e6147fa1f7522b9bcc4b9a85a2b6d64ed8353d686ab867a30b0b93cf3eb4ec",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 319,
+      "kind": "sql",
+      "first_line": 568,
+      "last_line": 568,
+      "sql_sha256": "c5270ad843526b649da7a2f3a629b0b73eb0266e3861c10829de1db82cc2437c",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 320,
+      "kind": "sql",
+      "first_line": 569,
+      "last_line": 569,
+      "sql_sha256": "c2e6147fa1f7522b9bcc4b9a85a2b6d64ed8353d686ab867a30b0b93cf3eb4ec",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 321,
+      "kind": "sql",
+      "first_line": 570,
+      "last_line": 570,
+      "sql_sha256": "c2e6147fa1f7522b9bcc4b9a85a2b6d64ed8353d686ab867a30b0b93cf3eb4ec",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 322,
+      "kind": "sql",
+      "first_line": 574,
+      "last_line": 574,
+      "sql_sha256": "d1f436a4b3451068404b0e37fe84097d85d2c78960ac62d884582603be0d297d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 323,
+      "kind": "sql",
+      "first_line": 577,
+      "last_line": 577,
+      "sql_sha256": "03adc3d1df79d943b212190dde6590593a07ec0c0cc04695ea4d8849fe1f22dd",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  negative substring length not allowed"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 324,
+      "kind": "sql",
+      "first_line": 581,
+      "last_line": 581,
+      "sql_sha256": "9657eb3939240d9af8d95c2558879c035f598b9545faed1967e14c1ff48be281",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 325,
+      "kind": "sql",
+      "first_line": 585,
+      "last_line": 585,
+      "sql_sha256": "3e984f974c2ba73b9b7a0fb305f04351b9d0ede1f5d8d7da7cccfd1bb52234b4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 326,
+      "kind": "sql",
+      "first_line": 587,
+      "last_line": 587,
+      "sql_sha256": "07868d40c3dfeada67ea75a6b32cf215c1099d93c067b18dd057047ca3fb4084",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 327,
+      "kind": "sql",
+      "first_line": 588,
+      "last_line": 588,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 328,
+      "kind": "sql",
+      "first_line": 589,
+      "last_line": 589,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 329,
+      "kind": "sql",
+      "first_line": 590,
+      "last_line": 590,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 330,
+      "kind": "sql",
+      "first_line": 591,
+      "last_line": 591,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 331,
+      "kind": "sql",
+      "first_line": 593,
+      "last_line": 594,
+      "sql_sha256": "64c0db169eff4df8e360e887696caca2cc21524622fb53fcef025cbd242bcadd",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 332,
+      "kind": "sql",
+      "first_line": 596,
+      "last_line": 596,
+      "sql_sha256": "07868d40c3dfeada67ea75a6b32cf215c1099d93c067b18dd057047ca3fb4084",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 333,
+      "kind": "sql",
+      "first_line": 597,
+      "last_line": 597,
+      "sql_sha256": "9ccf50baf0cbeed8dd57d65e561349331416f88048878ce86e7b9b11eb287fa3",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 334,
+      "kind": "sql",
+      "first_line": 598,
+      "last_line": 598,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 335,
+      "kind": "sql",
+      "first_line": 599,
+      "last_line": 599,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 336,
+      "kind": "sql",
+      "first_line": 600,
+      "last_line": 600,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 337,
+      "kind": "sql",
+      "first_line": 601,
+      "last_line": 601,
+      "sql_sha256": "5c154f4fa94c0a8b12b8b7dc8d0e78d43ad8f6d620f799776f38992103289c23",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 338,
+      "kind": "sql",
+      "first_line": 603,
+      "last_line": 604,
+      "sql_sha256": "559a32ca57164bc631bad15338d3786a7d65eac3720462555f549896021fe6cf",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 339,
+      "kind": "sql",
+      "first_line": 606,
+      "last_line": 606,
+      "sql_sha256": "d19a035ef5cb45580aa1b3048f1d382a39cd4564bb6008e62fb056733a1a2f4f",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 340,
+      "kind": "sql",
+      "first_line": 611,
+      "last_line": 611,
+      "sql_sha256": "a7f95345a1a811ae485b7540dd1240eed559a7d66d875f6e916092bc4629bc2d",
+      "feature_indicators": [
+        "bytea_functions",
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 341,
+      "kind": "sql",
+      "first_line": 613,
+      "last_line": 613,
+      "sql_sha256": "c0bc15a5a218f2bd1151515649bd6acf0e3e56ec28ac98a08d3b07a6e362b010",
+      "feature_indicators": [
+        "bytea_functions",
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 342,
+      "kind": "sql",
+      "first_line": 614,
+      "last_line": 614,
+      "sql_sha256": "a0bcb86fbdb33f3d6a30f5369baace89816753dbb88d853b4091de4ef4c52770",
+      "feature_indicators": [
+        "bytea_functions",
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 343,
+      "kind": "sql",
+      "first_line": 620,
+      "last_line": 620,
+      "sql_sha256": "c5270ad843526b649da7a2f3a629b0b73eb0266e3861c10829de1db82cc2437c",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 344,
+      "kind": "sql",
+      "first_line": 621,
+      "last_line": 621,
+      "sql_sha256": "a0bcb86fbdb33f3d6a30f5369baace89816753dbb88d853b4091de4ef4c52770",
+      "feature_indicators": [
+        "bytea_functions",
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 345,
+      "kind": "sql",
+      "first_line": 622,
+      "last_line": 622,
+      "sql_sha256": "a0bcb86fbdb33f3d6a30f5369baace89816753dbb88d853b4091de4ef4c52770",
+      "feature_indicators": [
+        "bytea_functions",
+        "mutation"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 346,
+      "kind": "sql",
+      "first_line": 626,
+      "last_line": 626,
+      "sql_sha256": "d1f436a4b3451068404b0e37fe84097d85d2c78960ac62d884582603be0d297d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 347,
+      "kind": "sql",
+      "first_line": 629,
+      "last_line": 629,
+      "sql_sha256": "03adc3d1df79d943b212190dde6590593a07ec0c0cc04695ea4d8849fe1f22dd",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  negative substring length not allowed"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 348,
+      "kind": "sql",
+      "first_line": 633,
+      "last_line": 633,
+      "sql_sha256": "9657eb3939240d9af8d95c2558879c035f598b9545faed1967e14c1ff48be281",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 349,
+      "kind": "sql",
+      "first_line": 637,
+      "last_line": 637,
+      "sql_sha256": "3e984f974c2ba73b9b7a0fb305f04351b9d0ede1f5d8d7da7cccfd1bb52234b4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 350,
+      "kind": "sql",
+      "first_line": 639,
+      "last_line": 639,
+      "sql_sha256": "d19a035ef5cb45580aa1b3048f1d382a39cd4564bb6008e62fb056733a1a2f4f",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 351,
+      "kind": "sql",
+      "first_line": 648,
+      "last_line": 648,
+      "sql_sha256": "e4d1462ee8b4513e06878cdccabec172c503ed48852a7db8b386ed5da33a7821",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 352,
+      "kind": "sql",
+      "first_line": 649,
+      "last_line": 649,
+      "sql_sha256": "039821d370130b2d36ad54b594c1414a725361dc8f5270f4a9419b8907c362b2",
+      "feature_indicators": [
+        "mutation"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 353,
+      "kind": "sql",
+      "first_line": 650,
+      "last_line": 650,
+      "sql_sha256": "521611697cf286e160353130befa68b26db33a331129555fdb9336457f2ece97",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 354,
+      "kind": "sql",
+      "first_line": 651,
+      "last_line": 651,
+      "sql_sha256": "3e91ca6d0b4d07f5e1861c00642e8847c5b0626a4247958b1878a3481c7dcfa7",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 355,
+      "kind": "sql",
+      "first_line": 652,
+      "last_line": 652,
+      "sql_sha256": "f98b3bf24c970dfda2c1a9cafa3126473cd251ca31aee345c39c9528c12ee159",
+      "feature_indicators": [
+        "ddl_lifecycle_storage"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 356,
+      "kind": "sql",
+      "first_line": 658,
+      "last_line": 658,
+      "sql_sha256": "0e57a64206cca52300a3a4f4c4c3d19dfbf713376afcab517fcaebb5102c33ad",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_658"
+      ]
+    },
+    {
+      "unit": 357,
+      "kind": "sql",
+      "first_line": 664,
+      "last_line": 664,
+      "sql_sha256": "b7960679e21081ab14e2bc2b9515364078ab26236c71bd72d1e049a5d5488ba5",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_664"
+      ]
+    },
+    {
+      "unit": 358,
+      "kind": "sql",
+      "first_line": 666,
+      "last_line": 666,
+      "sql_sha256": "af42b6f4669d8046fe16ba26046b7aef141db2f2b8a1528c902cd715ae6afa63",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_666"
+      ]
+    },
+    {
+      "unit": 359,
+      "kind": "sql",
+      "first_line": 668,
+      "last_line": 668,
+      "sql_sha256": "cdc45af880aec0cf5c2e52176d444d08ed238c9169fd3c35e0aaa4616936afd4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_668"
+      ]
+    },
+    {
+      "unit": 360,
+      "kind": "sql",
+      "first_line": 670,
+      "last_line": 670,
+      "sql_sha256": "54bfc904067f4a31309b1a14833f88943da2cb38909708ee4389c6b6b35eeb4f",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_670"
+      ]
+    },
+    {
+      "unit": 361,
+      "kind": "sql",
+      "first_line": 672,
+      "last_line": 672,
+      "sql_sha256": "6aaddadfc2b059c2c0eda26643b289acc462112766aef4f325171579a865090b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_672"
+      ]
+    },
+    {
+      "unit": 362,
+      "kind": "sql",
+      "first_line": 677,
+      "last_line": 677,
+      "sql_sha256": "00e93391b56a8bad426640baeabb70ecc9848a30b1713753560d1c1f27679b6d",
+      "feature_indicators": [],
+      "editing_functions": [
+        "replace"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_677"
+      ]
+    },
+    {
+      "unit": 363,
+      "kind": "sql",
+      "first_line": 679,
+      "last_line": 679,
+      "sql_sha256": "9118c364dcb683ee8d0c16b436d9ab44f5c6b6875cecf0c2d56d528186fbf4e7",
+      "feature_indicators": [],
+      "editing_functions": [
+        "replace"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_679"
+      ]
+    },
+    {
+      "unit": 364,
+      "kind": "sql",
+      "first_line": 681,
+      "last_line": 681,
+      "sql_sha256": "a6deea07d7ca88d3677c1f6133bd75cce9cd02d9142f246fbaaa9a623f068e3f",
+      "feature_indicators": [],
+      "editing_functions": [
+        "replace"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_681"
+      ]
+    },
+    {
+      "unit": 365,
+      "kind": "sql",
+      "first_line": 686,
+      "last_line": 686,
+      "sql_sha256": "32104b675cd2e736458d72bc18fe48f06314553d76cea4c9ffad5d45856c9742",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_686"
+      ]
+    },
+    {
+      "unit": 366,
+      "kind": "sql",
+      "first_line": 688,
+      "last_line": 688,
+      "sql_sha256": "4fa2c64dfd90400559e0540899f24b85c748bb723cd854604baaa697adb0ffe9",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_688"
+      ]
+    },
+    {
+      "unit": 367,
+      "kind": "sql",
+      "first_line": 690,
+      "last_line": 690,
+      "sql_sha256": "b6184ce018bde176b7beab89ae339f799526e87f705aee740ba855a51fe28260",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_690"
+      ]
+    },
+    {
+      "unit": 368,
+      "kind": "sql",
+      "first_line": 692,
+      "last_line": 692,
+      "sql_sha256": "6aa9106387b79967fa17b247ba2aa783652128fc9dbaf0456eee81f39502cfbc",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_692"
+      ]
+    },
+    {
+      "unit": 369,
+      "kind": "sql",
+      "first_line": 694,
+      "last_line": 694,
+      "sql_sha256": "f5e5617362d2685acb7328dd4ea2fdfd986599cc5a661ef30ed95f3207374ef7",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_694"
+      ]
+    },
+    {
+      "unit": 370,
+      "kind": "sql",
+      "first_line": 696,
+      "last_line": 696,
+      "sql_sha256": "5c7b442a7cbb57d812daf19886cb1881a98fb88da4e0b59973ee89af66313aca",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_696"
+      ]
+    },
+    {
+      "unit": 371,
+      "kind": "sql",
+      "first_line": 698,
+      "last_line": 698,
+      "sql_sha256": "e58015030bc383f2668d8dd6f60e01c6bfdc15ef6e1f2dbe6383a5dd9bc47b89",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  field position must not be zero"
+      ],
+      "adopted_excerpt_ids": [
+        "strings_698"
+      ]
+    },
+    {
+      "unit": 372,
+      "kind": "sql",
+      "first_line": 700,
+      "last_line": 700,
+      "sql_sha256": "c561cf22d138644ef7f52a1b57fea09cd7973c78167c5f9c06396b7bac9e27cb",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_700"
+      ]
+    },
+    {
+      "unit": 373,
+      "kind": "sql",
+      "first_line": 702,
+      "last_line": 702,
+      "sql_sha256": "446394e556d644a7183db96aaa67cc7406f736d76e480755b437a002a682f154",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_702"
+      ]
+    },
+    {
+      "unit": 374,
+      "kind": "sql",
+      "first_line": 704,
+      "last_line": 704,
+      "sql_sha256": "c21cfc0df888deaadfcca57de0cde24ad1f311e310ba535f232c1c94cd1cd9fb",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_704"
+      ]
+    },
+    {
+      "unit": 375,
+      "kind": "sql",
+      "first_line": 706,
+      "last_line": 706,
+      "sql_sha256": "5e1f3dba7ce627da034eb13df64164ddff120f2385a50ddced40b3da41b994f0",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_706"
+      ]
+    },
+    {
+      "unit": 376,
+      "kind": "sql",
+      "first_line": 708,
+      "last_line": 708,
+      "sql_sha256": "9e11988d02bd6a1a8fe91093db52dfedc2b85494c66c297100d758b647719715",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_708"
+      ]
+    },
+    {
+      "unit": 377,
+      "kind": "sql",
+      "first_line": 710,
+      "last_line": 710,
+      "sql_sha256": "522c6cef8ab4ab51dbc97bae4c2c37c969ecba897a0355926a13e2d4d2beb91e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_710"
+      ]
+    },
+    {
+      "unit": 378,
+      "kind": "sql",
+      "first_line": 712,
+      "last_line": 712,
+      "sql_sha256": "6d9bb1eebd96efb028b59e44f45a304734a14844dcc52419bbf005a172dc8372",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_712"
+      ]
+    },
+    {
+      "unit": 379,
+      "kind": "sql",
+      "first_line": 714,
+      "last_line": 714,
+      "sql_sha256": "d7c2d26e5bcebaeb2c5d15112781bfb8490c110e01a8e79155ef82d0d83aa403",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_714"
+      ]
+    },
+    {
+      "unit": 380,
+      "kind": "sql",
+      "first_line": 716,
+      "last_line": 716,
+      "sql_sha256": "0013edc7568e0ca0dfe5ce0d7f981a193be9eb728f796b1ffd25596510c5dfe3",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_716"
+      ]
+    },
+    {
+      "unit": 381,
+      "kind": "sql",
+      "first_line": 718,
+      "last_line": 718,
+      "sql_sha256": "f7b0952e6857315c66c84c4135a369f557eafd244923e35ab57af3949c4a7a2e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_718"
+      ]
+    },
+    {
+      "unit": 382,
+      "kind": "sql",
+      "first_line": 723,
+      "last_line": 723,
+      "sql_sha256": "f9ce2208b974a5072693bd06e8456abda77ebb9d56e801adabaaf7dcfaf87cee",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 383,
+      "kind": "sql",
+      "first_line": 724,
+      "last_line": 724,
+      "sql_sha256": "0ba7fd788198c8d04c4a43ed213a782b87e31255c3b3b1781d0469d53f674c18",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 384,
+      "kind": "sql",
+      "first_line": 725,
+      "last_line": 725,
+      "sql_sha256": "4c75c912bcbdc09baf761186f1fae83ef6ca5f485485fa1b729e378905694ac5",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 385,
+      "kind": "sql",
+      "first_line": 726,
+      "last_line": 726,
+      "sql_sha256": "8a7d461a45b403bfd4787ed9af375c2581525c99a3e136cf6e7791ddf2a8b8b7",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 386,
+      "kind": "sql",
+      "first_line": 728,
+      "last_line": 728,
+      "sql_sha256": "128b3a9129b96b6a3c698852f8b1ba57f9e9ec2430c3fe1f725681543d68ef8b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 387,
+      "kind": "sql",
+      "first_line": 729,
+      "last_line": 729,
+      "sql_sha256": "b576b972ba93e75c709f0520b5682d4eea172614c3b2100e5e4c6cb837466cc2",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 388,
+      "kind": "sql",
+      "first_line": 730,
+      "last_line": 730,
+      "sql_sha256": "35171902dfb32f847091d716b4ba3534256a3492328fa40de279a4022a9a5883",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 389,
+      "kind": "sql",
+      "first_line": 731,
+      "last_line": 731,
+      "sql_sha256": "bf71d37d32b33fe810d3d87b7f31d0b6f65ae1d409984c728e4cbd681655d49b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 390,
+      "kind": "sql",
+      "first_line": 733,
+      "last_line": 733,
+      "sql_sha256": "20346dac77dd57f0f88e36404f395722145e1e5f33c790e169af7559ab819eca",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 391,
+      "kind": "sql",
+      "first_line": 734,
+      "last_line": 734,
+      "sql_sha256": "0c80cdbb884db16d52510a57f66dbc862155bdf47af242142856439f0f384ca7",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 392,
+      "kind": "sql",
+      "first_line": 735,
+      "last_line": 735,
+      "sql_sha256": "402d26b5a310a7071399adf8b64ee0e72bed858b5d83ad2c3a576d8915881d30",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 393,
+      "kind": "sql",
+      "first_line": 736,
+      "last_line": 736,
+      "sql_sha256": "1b4c1c6a5707a25e789fa666ef6304f243cc22a53bb4ebaedb131d3ec76d217b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 394,
+      "kind": "sql",
+      "first_line": 741,
+      "last_line": 741,
+      "sql_sha256": "cf29cb9b4dc2f0a459848afe5f28a8cd6059a4821f6a8fa6f31eb57576d4d868",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 395,
+      "kind": "sql",
+      "first_line": 743,
+      "last_line": 743,
+      "sql_sha256": "779c91c8641c1ca0e989eaf7a55f62902ea95317840dcacac7c4e48cb6e56688",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 396,
+      "kind": "sql",
+      "first_line": 744,
+      "last_line": 744,
+      "sql_sha256": "351967a641018f20a51428274da6f47771777d1de10c11841dc85bf93b934d9a",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 397,
+      "kind": "sql",
+      "first_line": 746,
+      "last_line": 746,
+      "sql_sha256": "3ddc12c67cc514d45a0fc96208397ce4e927e067b27a7c0b1cf7aebf638d6a75",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 398,
+      "kind": "sql",
+      "first_line": 747,
+      "last_line": 747,
+      "sql_sha256": "2c70991344ed8f237271beddd38340479a23271537a3a957afe35336d9ba359c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 399,
+      "kind": "sql",
+      "first_line": 749,
+      "last_line": 749,
+      "sql_sha256": "f02b1d034e9f2695ac82043f56b24b1472e0657cfc27f18b275aa0d74becf706",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 400,
+      "kind": "sql",
+      "first_line": 750,
+      "last_line": 750,
+      "sql_sha256": "2a77198ea678a780eda40db29330562167f15eeda6456fedde28018b5f1bdb9c",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 401,
+      "kind": "sql",
+      "first_line": 752,
+      "last_line": 752,
+      "sql_sha256": "7533eeaffafd6092c87e736e2edb8e2aaaa1393955aa83137a5063a9e65e2f92",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 402,
+      "kind": "sql",
+      "first_line": 753,
+      "last_line": 753,
+      "sql_sha256": "54b0095578c7415de3611e576dabb7de63ae6a062e48df99f2c0b7d09a513098",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 403,
+      "kind": "sql",
+      "first_line": 758,
+      "last_line": 758,
+      "sql_sha256": "84c7c69deee513b8dbe28c0ccc65b87be36f2fe3038cd83651b3b218b46b299d",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 404,
+      "kind": "sql",
+      "first_line": 759,
+      "last_line": 759,
+      "sql_sha256": "5be425102df974f53be6208dc393e0de2a09d2cca0e8a7d7560040df187d6521",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 405,
+      "kind": "sql",
+      "first_line": 761,
+      "last_line": 761,
+      "sql_sha256": "7719f5231fffa27edc1199c0abc587fa2b4190bec462e602647c85b828c46f70",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 406,
+      "kind": "sql",
+      "first_line": 762,
+      "last_line": 762,
+      "sql_sha256": "c11e4d4f9692f6eec2b047db1f6c2689b1fa5e12dbef1c42da7832427ccfa171",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 407,
+      "kind": "sql",
+      "first_line": 764,
+      "last_line": 764,
+      "sql_sha256": "cb35ca56b9e58c321d179fcbbfd99f54adbd4b1c036ce4300c42f904fa835b11",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 408,
+      "kind": "sql",
+      "first_line": 765,
+      "last_line": 765,
+      "sql_sha256": "e79cf778793776ffbdbfc0f1aa5bed150054ccfb0f0278bc23c94d56cc0f5930",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 409,
+      "kind": "sql",
+      "first_line": 766,
+      "last_line": 766,
+      "sql_sha256": "3e658fb61565d29eae8607ec4f77cc1420456b9a629507c27d37fab204530b4b",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 410,
+      "kind": "sql",
+      "first_line": 767,
+      "last_line": 767,
+      "sql_sha256": "b4b4720632fb3d1a708c54eedefb648f77b89bdff60450d77b9ecdf36804804e",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 411,
+      "kind": "sql",
+      "first_line": 772,
+      "last_line": 772,
+      "sql_sha256": "3323cd384d0f6a0064000837e339ae419a0e171ea637dd92695c7c2c12d61b9d",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 412,
+      "kind": "sql",
+      "first_line": 773,
+      "last_line": 773,
+      "sql_sha256": "3e802ac778bd64cde8868c47d4d8f8bf7fb2dfb2aaafd7af9fe8fbb1a6f60833",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 413,
+      "kind": "sql",
+      "first_line": 774,
+      "last_line": 774,
+      "sql_sha256": "98c72bc9ac113acb1cd2f717f84dd90667b2dd80a107dcd61b70e98b23a45079",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 414,
+      "kind": "sql",
+      "first_line": 775,
+      "last_line": 776,
+      "sql_sha256": "8f5e8f2dcdb71dbfa4cd8273d041eeba99ffbf88de8b288b2bc4bfd82ab369c9",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 415,
+      "kind": "sql",
+      "first_line": 777,
+      "last_line": 777,
+      "sql_sha256": "8284194987fcca6d0086997dfc0d6602d876649e289cb9613b79c4fb1a6bc9d0",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 416,
+      "kind": "sql",
+      "first_line": 778,
+      "last_line": 778,
+      "sql_sha256": "8242f200bb13df18a9601e2d691b1f56c60a76b67f669b5431bed5fa315581ea",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 417,
+      "kind": "sql",
+      "first_line": 783,
+      "last_line": 783,
+      "sql_sha256": "56f42c38be4c336feeb19d894cc1ceac9ca5eae88507494bf38c133f55642d52",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 418,
+      "kind": "sql",
+      "first_line": 784,
+      "last_line": 784,
+      "sql_sha256": "5389c8b18b0c3faf5be7516447d9e52cd97c17cdacb2d16e2798be4c354ea12e",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  index 99 out of valid range, 0..71"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 419,
+      "kind": "sql",
+      "first_line": 785,
+      "last_line": 785,
+      "sql_sha256": "7fe2db02bcf2ebbb48458b8e8af7dba4585b8dd501aff7084cbaa3a574cee111",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 420,
+      "kind": "sql",
+      "first_line": 786,
+      "last_line": 786,
+      "sql_sha256": "91723d89468cdce990e32e452fa750d243abe2ea09a7c4f7455ff609c0e328ba",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  index 99 out of valid range, 0..71"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 421,
+      "kind": "sql",
+      "first_line": 787,
+      "last_line": 787,
+      "sql_sha256": "5118da821c9270ff6f943fd7548659b6618145160ca6638c2a19bc8915e54ff8",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 422,
+      "kind": "sql",
+      "first_line": 788,
+      "last_line": 788,
+      "sql_sha256": "353c0f74d29a57bcf514171ef2089e86d996853969b69fd2b422502de5bdbdf4",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  index 99 out of valid range, 0..8"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 423,
+      "kind": "sql",
+      "first_line": 789,
+      "last_line": 789,
+      "sql_sha256": "13ea2bea3ac18d6bb3952acd777cfd5c46a9c46809b42c3d00ebc0279180cc57",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 424,
+      "kind": "sql",
+      "first_line": 790,
+      "last_line": 790,
+      "sql_sha256": "5cc1459f9b62977ce8fddfd2cb6252d268fce1791ee9e99342c7c397ff3c276e",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  index 99 out of valid range, 0..8"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 425,
+      "kind": "sql",
+      "first_line": 795,
+      "last_line": 795,
+      "sql_sha256": "02e056c4b7a7422f0b9c1cc83bb1d6d75e7dbf8ffdb890b82552c92c83885ec3",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 426,
+      "kind": "sql",
+      "first_line": 796,
+      "last_line": 796,
+      "sql_sha256": "8039a12422fce53c97a482950a0f1c02a0af89ea3db8b84637e709bbffb387fc",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 427,
+      "kind": "sql",
+      "first_line": 797,
+      "last_line": 798,
+      "sql_sha256": "28ab2cfe3077aece5fef87a98b9c061c25e3a436c33c3a4b281d6734fea48238",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 428,
+      "kind": "sql",
+      "first_line": 800,
+      "last_line": 800,
+      "sql_sha256": "19b0e6ce7a72f61dacbc2ec8c7782972ed73fcab96a6e5b0dcc977dc1232e3e7",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 429,
+      "kind": "sql",
+      "first_line": 801,
+      "last_line": 801,
+      "sql_sha256": "c5bc7eabd85799f3cc4e496efd5b4d37a91145bac8b7c4fedd927f73e3cee107",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 430,
+      "kind": "sql",
+      "first_line": 802,
+      "last_line": 802,
+      "sql_sha256": "dd1532645aa98ebfb3ef8499b01abffb82a8f9d1183413ff894435ee4920fb9f",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 431,
+      "kind": "sql",
+      "first_line": 803,
+      "last_line": 803,
+      "sql_sha256": "45a63801ce95abb76a5df96cfe3ad6a541a146920bfd09cd8c53b98053e57538",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  smallint out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 432,
+      "kind": "sql",
+      "first_line": 805,
+      "last_line": 805,
+      "sql_sha256": "a420a28bbdd06a64e0ea09da072b634038a856d6c0e07a0028a524e35b3dbfb6",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 433,
+      "kind": "sql",
+      "first_line": 806,
+      "last_line": 806,
+      "sql_sha256": "e9864f273ef669ca71504318816170f679eb4609e63a5b5686da6f64bc99cf12",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 434,
+      "kind": "sql",
+      "first_line": 807,
+      "last_line": 807,
+      "sql_sha256": "840d59339dbf3a52b0e67b7aed22a8d97c9cd5d2df52886da76ee091a898f9ab",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 435,
+      "kind": "sql",
+      "first_line": 808,
+      "last_line": 808,
+      "sql_sha256": "95940fce7c4c2a6d8c95d4a73b379fcd31797ee5642e7faa67f129eb1e5d00c7",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  integer out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 436,
+      "kind": "sql",
+      "first_line": 810,
+      "last_line": 810,
+      "sql_sha256": "6096d1fcd4eea2aaf55e72b004622068c97b5846377cf0f3ffd41ea22c51399f",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 437,
+      "kind": "sql",
+      "first_line": 811,
+      "last_line": 811,
+      "sql_sha256": "44372d0dd8565c16cb5c3c5fde9bd29582c4a928e38daa58081eb43958ca0d19",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 438,
+      "kind": "sql",
+      "first_line": 812,
+      "last_line": 812,
+      "sql_sha256": "61c9db74fce7cc13678f47fc2ade039a6199ff587ededb248778f847ee39e631",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 439,
+      "kind": "sql",
+      "first_line": 813,
+      "last_line": 813,
+      "sql_sha256": "cfde09cf28490f35056f6ff070a1af1cf3a65502211c8ed571ec565301f579a1",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  bigint out of range"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 440,
+      "kind": "sql",
+      "first_line": 816,
+      "last_line": 816,
+      "sql_sha256": "ee6596e723148834fba46c5659857eca79859bd81383de9f6168b6a509ab0026",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 441,
+      "kind": "sql",
+      "first_line": 817,
+      "last_line": 817,
+      "sql_sha256": "169c2300b00b0f2750cdefa23799e22a83520d1f80b516b4ac5d7d71a67cad0f",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 442,
+      "kind": "sql",
+      "first_line": 818,
+      "last_line": 819,
+      "sql_sha256": "d7f39b7938c721b6456a7c3f8095a5f2444ba2e73c384835b5f3276eacec426b",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 443,
+      "kind": "sql",
+      "first_line": 824,
+      "last_line": 824,
+      "sql_sha256": "99143a92d0a80e73cd61d5a4338e8211f7d8bbc6b79ff0fbab1f1867893c4be2",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 444,
+      "kind": "sql",
+      "first_line": 825,
+      "last_line": 825,
+      "sql_sha256": "fc0b52e13c505dd89be87b91ed4cdea35e0bb543b6ebd05c7d5b45ca7682fbe0",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 445,
+      "kind": "sql",
+      "first_line": 827,
+      "last_line": 827,
+      "sql_sha256": "0d0a45e034972017ffecfb1015582fda4c522ea2808938ea221191c93fae0de6",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 446,
+      "kind": "sql",
+      "first_line": 828,
+      "last_line": 828,
+      "sql_sha256": "8e3a463baf14047a0afa396fb5dfec3d086a8670a4bae83c0f2b4992a50fc6df",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 447,
+      "kind": "sql",
+      "first_line": 830,
+      "last_line": 830,
+      "sql_sha256": "6055c3704a3958897a71de99819ecf69784b2b4a891f129d2625bd3c21bdd5a1",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 448,
+      "kind": "sql",
+      "first_line": 831,
+      "last_line": 831,
+      "sql_sha256": "62c0bbaf353fd607f34b6edbdf6a17eeaae12b4e163da588b13ad696767d18f8",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 449,
+      "kind": "sql",
+      "first_line": 833,
+      "last_line": 833,
+      "sql_sha256": "0d0a45e034972017ffecfb1015582fda4c522ea2808938ea221191c93fae0de6",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 450,
+      "kind": "sql",
+      "first_line": 834,
+      "last_line": 834,
+      "sql_sha256": "8e3a463baf14047a0afa396fb5dfec3d086a8670a4bae83c0f2b4992a50fc6df",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 451,
+      "kind": "sql",
+      "first_line": 836,
+      "last_line": 836,
+      "sql_sha256": "644d3682a953becb8b5e358b333736c495d1006a53b32b699d87059bc2c0c4df",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 452,
+      "kind": "sql",
+      "first_line": 838,
+      "last_line": 838,
+      "sql_sha256": "83a1843fc068248b5f25f8d9663715fe34dccc41c75631590732da826c5605f6",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 453,
+      "kind": "sql",
+      "first_line": 840,
+      "last_line": 840,
+      "sql_sha256": "94a169fbd7a340cd95085efc1c6accbfbb32c566f484fe93c3a69be544983658",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 454,
+      "kind": "sql",
+      "first_line": 842,
+      "last_line": 842,
+      "sql_sha256": "4ffa9e1427acd3b7ca27cb4fc528c753920c4d7f2268fe56203a58c0bb2239bb",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 455,
+      "kind": "sql",
+      "first_line": 843,
+      "last_line": 843,
+      "sql_sha256": "62c0bbaf353fd607f34b6edbdf6a17eeaae12b4e163da588b13ad696767d18f8",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 456,
+      "kind": "sql",
+      "first_line": 845,
+      "last_line": 845,
+      "sql_sha256": "644d3682a953becb8b5e358b333736c495d1006a53b32b699d87059bc2c0c4df",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 457,
+      "kind": "sql",
+      "first_line": 847,
+      "last_line": 847,
+      "sql_sha256": "83a1843fc068248b5f25f8d9663715fe34dccc41c75631590732da826c5605f6",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 458,
+      "kind": "sql",
+      "first_line": 849,
+      "last_line": 849,
+      "sql_sha256": "94a169fbd7a340cd95085efc1c6accbfbb32c566f484fe93c3a69be544983658",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 459,
+      "kind": "sql",
+      "first_line": 851,
+      "last_line": 851,
+      "sql_sha256": "2eb22ccf859f37307bbd759424116c4da29ccb945964b69faaf267b262710235",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 460,
+      "kind": "sql",
+      "first_line": 857,
+      "last_line": 857,
+      "sql_sha256": "6d166febfa446530b12d959d2eac81b8fbc8a121f2ae6ca74be063cc38f8dfdf",
+      "feature_indicators": [
+        "session_setting"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 461,
+      "kind": "sql",
+      "first_line": 859,
+      "last_line": 859,
+      "sql_sha256": "46dd7a550baeee62f9c02e7ee32bd8c98248a2a633b95335e47affd1b4e8e40a",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 462,
+      "kind": "sql",
+      "first_line": 861,
+      "last_line": 861,
+      "sql_sha256": "0e765b95a851145df201e543f3929e7bcc165eb2d327b6a390b24f09e7c3ae69",
+      "feature_indicators": [],
+      "editing_functions": [
+        "lpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_861"
+      ]
+    },
+    {
+      "unit": 463,
+      "kind": "sql",
+      "first_line": 862,
+      "last_line": 862,
+      "sql_sha256": "9f9316c0804844f647a545fb98818b1d409a98d561ba27e6cefdb76a4b3e6a4a",
+      "feature_indicators": [],
+      "editing_functions": [
+        "lpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_862"
+      ]
+    },
+    {
+      "unit": 464,
+      "kind": "sql",
+      "first_line": 863,
+      "last_line": 863,
+      "sql_sha256": "d16a462c09f32fb9b695e76ccd22bd0f2bcdc5e0d56ec59ef71261e23ac08785",
+      "feature_indicators": [],
+      "editing_functions": [
+        "lpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_863"
+      ]
+    },
+    {
+      "unit": 465,
+      "kind": "sql",
+      "first_line": 864,
+      "last_line": 864,
+      "sql_sha256": "5caf66865833db6da6a06f3d970872cd279924ca27373cf56f8ce6fc9d71d307",
+      "feature_indicators": [],
+      "editing_functions": [
+        "lpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_864"
+      ]
+    },
+    {
+      "unit": 466,
+      "kind": "sql",
+      "first_line": 865,
+      "last_line": 865,
+      "sql_sha256": "9f781079206c9ce9e3f33792ea137d7e889e1dae17878853478c11a799cab91e",
+      "feature_indicators": [],
+      "editing_functions": [
+        "lpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_865"
+      ]
+    },
+    {
+      "unit": 467,
+      "kind": "sql",
+      "first_line": 867,
+      "last_line": 867,
+      "sql_sha256": "4d0f956481ff290daaf4bbde2607e19e55aafbb50b7c0d7adc86b4191310c734",
+      "feature_indicators": [],
+      "editing_functions": [
+        "rpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_867"
+      ]
+    },
+    {
+      "unit": 468,
+      "kind": "sql",
+      "first_line": 868,
+      "last_line": 868,
+      "sql_sha256": "70221bc0a75699455afb8f35c70757f4c02502fc655952b99140b19b079aac47",
+      "feature_indicators": [],
+      "editing_functions": [
+        "rpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_868"
+      ]
+    },
+    {
+      "unit": 469,
+      "kind": "sql",
+      "first_line": 869,
+      "last_line": 869,
+      "sql_sha256": "d7b915d124f91848b4898f0f6889fb238052c80744b20997e4277b6882995072",
+      "feature_indicators": [],
+      "editing_functions": [
+        "rpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_869"
+      ]
+    },
+    {
+      "unit": 470,
+      "kind": "sql",
+      "first_line": 870,
+      "last_line": 870,
+      "sql_sha256": "5d06c935dd4f0d5736649a7150c44826a829a2b50964a4c7c5f23f6c5ba40f7a",
+      "feature_indicators": [],
+      "editing_functions": [
+        "rpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_870"
+      ]
+    },
+    {
+      "unit": 471,
+      "kind": "sql",
+      "first_line": 871,
+      "last_line": 871,
+      "sql_sha256": "939b439d9d93d6ba36de54d878ba2c012ee8245f5cc2356446bc553969448054",
+      "feature_indicators": [],
+      "editing_functions": [
+        "rpad"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_871"
+      ]
+    },
+    {
+      "unit": 472,
+      "kind": "sql",
+      "first_line": 873,
+      "last_line": 873,
+      "sql_sha256": "877548942b3971dbc95e8aeaa7df38886ed13a5d22dc973b3b8dab8774a159df",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_873"
+      ]
+    },
+    {
+      "unit": 473,
+      "kind": "sql",
+      "first_line": 875,
+      "last_line": 875,
+      "sql_sha256": "5c393c53737dd56bf7f0069512f0960457c42b4cd6a5a773d7fdaf59b0575ec1",
+      "feature_indicators": [],
+      "editing_functions": [
+        "translate"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_875"
+      ]
+    },
+    {
+      "unit": 474,
+      "kind": "sql",
+      "first_line": 876,
+      "last_line": 876,
+      "sql_sha256": "6882f4f4c3d73a607f64a191e11eb4e515d5f64a0d34af6904ee2135eded588d",
+      "feature_indicators": [],
+      "editing_functions": [
+        "translate"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_876"
+      ]
+    },
+    {
+      "unit": 475,
+      "kind": "sql",
+      "first_line": 877,
+      "last_line": 877,
+      "sql_sha256": "b14cb07f2849db8b50d0d99054844284970d7e7550087cd71eb157dcd0441fb8",
+      "feature_indicators": [],
+      "editing_functions": [
+        "translate"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_877"
+      ]
+    },
+    {
+      "unit": 476,
+      "kind": "sql",
+      "first_line": 879,
+      "last_line": 879,
+      "sql_sha256": "f7ab7c2e3212bc907807173b1cc62fae30b451793f4d400b72ad3af767d078fd",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_ascii_879"
+      ]
+    },
+    {
+      "unit": 477,
+      "kind": "sql",
+      "first_line": 880,
+      "last_line": 880,
+      "sql_sha256": "9f09b10035f26842a9b6e1144dbdca115436d07a68f0c10514646c6fc42163ba",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "strings_ascii_880"
+      ]
+    },
+    {
+      "unit": 478,
+      "kind": "sql",
+      "first_line": 882,
+      "last_line": 882,
+      "sql_sha256": "23d4497d2304174abb8c38f6c95aca6cb0dcc74c44fc2b2168f8fad60ecb7dc2",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 479,
+      "kind": "sql",
+      "first_line": 883,
+      "last_line": 883,
+      "sql_sha256": "d26ed3675f06e47490d739a90001f2d4bf5fccbdc8512cdf9ab50ffda6f67e08",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  null character not permitted"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 480,
+      "kind": "sql",
+      "first_line": 885,
+      "last_line": 885,
+      "sql_sha256": "c5f0307fea194630f21c0f1f0de5115e3eb037abbd1337d13a5eddaf3a9ca98b",
+      "feature_indicators": [],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_885"
+      ]
+    },
+    {
+      "unit": 481,
+      "kind": "sql",
+      "first_line": 886,
+      "last_line": 886,
+      "sql_sha256": "9d6cf922bea8cb00061836582cb432f3b11196ec34377978bf4a03cf6581711f",
+      "feature_indicators": [],
+      "editing_functions": [
+        "repeat"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": [
+        "string_edit_strings_886"
+      ]
+    },
+    {
+      "unit": 482,
+      "kind": "sql",
+      "first_line": 888,
+      "last_line": 888,
+      "sql_sha256": "33c283a0d6e5540019946493c138be27cd8d8284324982b4f4adb7fcf3172b3d",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 483,
+      "kind": "sql",
+      "first_line": 889,
+      "last_line": 889,
+      "sql_sha256": "580784fcacb6064a6e4815dc3b3f8706717462270406a565e07702bfbe13f611",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 484,
+      "kind": "sql",
+      "first_line": 890,
+      "last_line": 890,
+      "sql_sha256": "6859d85d667a9dd40acf9e3a87718d6db1022c2c0d71b4f33d854ce93c259a24",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 485,
+      "kind": "sql",
+      "first_line": 891,
+      "last_line": 891,
+      "sql_sha256": "98febec1cec4927e121096519286f2f0aeed2f19f8e5724ef016c5609c724fd7",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 486,
+      "kind": "sql",
+      "first_line": 892,
+      "last_line": 892,
+      "sql_sha256": "4f75a9b9969d2de934266b1537fb2bfb922e03517e75bc4518f4e3f8ebd85450",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  negative substring length not allowed"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 487,
+      "kind": "sql",
+      "first_line": 894,
+      "last_line": 894,
+      "sql_sha256": "90a66021f76fcb023bdda0781135c97857f12fa59f06ed1abc25558fbc1adf0f",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 488,
+      "kind": "sql",
+      "first_line": 895,
+      "last_line": 895,
+      "sql_sha256": "80163812b0cb046e759666cb4a63ed84831a73e760681dbb1063c4b1840cbb74",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 489,
+      "kind": "sql",
+      "first_line": 896,
+      "last_line": 896,
+      "sql_sha256": "b975f1e0e04008490daea516c0f79e70436ee8b4dc7088a030d27b18b68c4263",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 490,
+      "kind": "sql",
+      "first_line": 897,
+      "last_line": 897,
+      "sql_sha256": "6f068cd75a3b32e2b9cf57a580b37104c356eade38446d71cd5e0161f7768bc9",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 491,
+      "kind": "sql",
+      "first_line": 898,
+      "last_line": 898,
+      "sql_sha256": "f909f72c517180ec7766d7f37716db2d4bbc04e799b9008ff7f615663dcc941d",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 492,
+      "kind": "sql",
+      "first_line": 899,
+      "last_line": 899,
+      "sql_sha256": "20cac8e0ccf00dfc28ceaf9feb45d26210c505adfbcde74b1fe0f10b910215b0",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 493,
+      "kind": "sql",
+      "first_line": 900,
+      "last_line": 900,
+      "sql_sha256": "d2822849c1915e4b7e20a5775c47e5fb01469d0a6e5cd30162d40a3ed9bb8893",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [
+        "overlay"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 494,
+      "kind": "sql",
+      "first_line": 901,
+      "last_line": 901,
+      "sql_sha256": "617e870cbe783ed6698f95a3e4a7c99f5682f2af7cdedca4d8894a8c53d7bffb",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [
+        "overlay"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 495,
+      "kind": "sql",
+      "first_line": 902,
+      "last_line": 902,
+      "sql_sha256": "575d9e4ecc1b94c443b9736830441c9b4fd43986453ddd4572e66e9f38717c1c",
+      "feature_indicators": [
+        "bytea_functions",
+        "escape_or_unicode_literals"
+      ],
+      "editing_functions": [
+        "overlay"
+      ],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 496,
+      "kind": "sql",
+      "first_line": 904,
+      "last_line": 904,
+      "sql_sha256": "ab11631a5a3d43002b37507491c308e7668c2a7c5b41819f994a19d91e83bbc9",
+      "feature_indicators": [
+        "bytea_functions"
+      ],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 497,
+      "kind": "sql",
+      "first_line": 906,
+      "last_line": 906,
+      "sql_sha256": "b050d492a46d667b68b793bcc6cf371152f4e79bff31b21cd8b43793f0109772",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 498,
+      "kind": "sql",
+      "first_line": 907,
+      "last_line": 907,
+      "sql_sha256": "affca708c57388604b4841fef0bd36d8162f7eff95bc9d13761a86fb15576dc6",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 499,
+      "kind": "sql",
+      "first_line": 908,
+      "last_line": 908,
+      "sql_sha256": "47c3307f8f031dfe5d6d72e9935d048e4c1ef1dacad51047f1f203969c357b45",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 500,
+      "kind": "sql",
+      "first_line": 910,
+      "last_line": 910,
+      "sql_sha256": "e9127837cffb16913a33db5bd21b7c118f4f407f87ab2684666051e7e98aeb28",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 501,
+      "kind": "sql",
+      "first_line": 911,
+      "last_line": 911,
+      "sql_sha256": "5b721f9f70ddd1ecdc9eb13519bf1c84d7991e86438345351889e7582e1c7713",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 502,
+      "kind": "sql",
+      "first_line": 912,
+      "last_line": 912,
+      "sql_sha256": "ee5d06487c343a19e42dd5c5daf336a6f2c177e695defc357a1a2e95b44e209e",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 503,
+      "kind": "sql",
+      "first_line": 913,
+      "last_line": 913,
+      "sql_sha256": "2f509e17d28edeeee9e4a49b8e2a400008d04cbc706a089fa190f76ff3551903",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode code point: 2FFFFF"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 504,
+      "kind": "sql",
+      "first_line": 914,
+      "last_line": 914,
+      "sql_sha256": "03b30c28b9060a8c11ca6a8f9e85063df835e3a587b21d1b7be5fa7ba8ec3933",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 505,
+      "kind": "sql",
+      "first_line": 915,
+      "last_line": 915,
+      "sql_sha256": "98012b4069938630360bbe33ea4435410a007404be454627cd5361f33a15976b",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode surrogate pair"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 506,
+      "kind": "sql",
+      "first_line": 916,
+      "last_line": 916,
+      "sql_sha256": "0aa57359e1fac3a068d31f33d0d14e773da741f7275eb1a39340bd4240346d15",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode code point: 2FFFFF"
+      ],
+      "adopted_excerpt_ids": []
+    },
+    {
+      "unit": 507,
+      "kind": "sql",
+      "first_line": 917,
+      "last_line": 917,
+      "sql_sha256": "7137a11b74f3e882956c9d13ded54548e8b43f7549059a0f06c7406abb7cf6f4",
+      "feature_indicators": [],
+      "editing_functions": [],
+      "expected_errors": [
+        "ERROR:  invalid Unicode escape"
+      ],
+      "adopted_excerpt_ids": []
+    }
+  ]
+}

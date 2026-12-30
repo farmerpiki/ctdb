@@ -1,0 +1,74 @@
+{
+  "cpu": 0,
+  "process_pairs": 7,
+  "rounds_per_process": 9,
+  "units": "nanoseconds/query",
+  "SQL_medians": {
+    "before": {
+      "point": 1.356,
+      "filter_offset_limit": 693.909
+    },
+    "after": {
+      "point": 1.364,
+      "filter_offset_limit": 694.524
+    }
+  },
+  "raw_SQL_samples": {
+    "before": {
+      "point": [
+        1.351,
+        1.358,
+        1.356,
+        1.355,
+        1.361,
+        1.365,
+        1.356
+      ],
+      "filter_offset_limit": [
+        700.34,
+        693.909,
+        695.123,
+        695.019,
+        692.975,
+        693.787,
+        693.527
+      ]
+    },
+    "after": {
+      "point": [
+        1.361,
+        1.365,
+        1.359,
+        1.383,
+        1.364,
+        1.363,
+        1.365
+      ],
+      "filter_offset_limit": [
+        694.361,
+        696.443,
+        724.402,
+        708.53,
+        693.872,
+        694.007,
+        694.524
+      ]
+    }
+  },
+  "matching_checksum": 16394496000,
+  "executable_sha256": {
+    "before": "d0167186d0082b3ab17869039dcf6c5ace430e536bb5591a6eb7047ecfb26eff",
+    "after": "d0167186d0082b3ab17869039dcf6c5ace430e536bb5591a6eb7047ecfb26eff"
+  },
+  "scope": "Existing point/scan regression check, saved before and rebuilt after GCC16 Release module executables; alternating CPU-pinned processes after compiler/test jobs completed. Not SIMILAR TO throughput or a PostgreSQL/storage comparison.",
+  "text_sections": {
+    "before": {
+      "bytes": 92248,
+      "sha256": "6058df7876d3948e0a1c8259605c911bfed6f8535453ea1449163fb4ce632187"
+    },
+    "after": {
+      "bytes": 92248,
+      "sha256": "6058df7876d3948e0a1c8259605c911bfed6f8535453ea1449163fb4ce632187"
+    }
+  }
+}

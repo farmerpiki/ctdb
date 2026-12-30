@@ -1,0 +1,51 @@
+{
+  "cpu": 0,
+  "process_pairs": 5,
+  "rounds_per_process": 9,
+  "units": "nanoseconds/query",
+  "SQL_medians": {
+    "before": {
+      "point": 1.362,
+      "filter_offset_limit": 697.828
+    },
+    "after": {
+      "point": 1.358,
+      "filter_offset_limit": 697.265
+    }
+  },
+  "raw_SQL_samples": {
+    "before": {
+      "point": [
+        1.363,
+        1.356,
+        1.362,
+        1.355,
+        1.37
+      ],
+      "filter_offset_limit": [
+        696.686,
+        699.916,
+        698.428,
+        696.571,
+        697.828
+      ]
+    },
+    "after": {
+      "point": [
+        1.356,
+        1.361,
+        1.357,
+        1.36,
+        1.358
+      ],
+      "filter_offset_limit": [
+        698.413,
+        690.081,
+        704.526,
+        697.265,
+        694.286
+      ]
+    }
+  },
+  "checksum": 16394496000
+}

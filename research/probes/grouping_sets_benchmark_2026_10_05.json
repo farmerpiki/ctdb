@@ -1,0 +1,68 @@
+{
+  "cpu": 0,
+  "process_pairs": 7,
+  "rounds_per_process": 9,
+  "units": "nanoseconds/query",
+  "SQL_medians": {
+    "before": {
+      "point": 1.364,
+      "filter_offset_limit": 696.725
+    },
+    "after": {
+      "point": 1.361,
+      "filter_offset_limit": 697.97
+    }
+  },
+  "raw_SQL_samples": {
+    "before": {
+      "point": [
+        1.353,
+        1.357,
+        1.372,
+        1.364,
+        1.37,
+        1.36,
+        1.366
+      ],
+      "filter_offset_limit": [
+        701.289,
+        698.374,
+        696.725,
+        694.229,
+        692.229,
+        690.729,
+        701.014
+      ]
+    },
+    "after": {
+      "point": [
+        1.366,
+        1.361,
+        1.358,
+        1.389,
+        1.359,
+        1.357,
+        1.362
+      ],
+      "filter_offset_limit": [
+        697.97,
+        698.827,
+        713.251,
+        698.083,
+        689.824,
+        692.405,
+        695.925
+      ]
+    }
+  },
+  "matching_checksum": 16394496000,
+  "executable_text_sha256": {
+    "before": "6058df7876d3948e0a1c8259605c911bfed6f8535453ea1449163fb4ce632187",
+    "after": "6058df7876d3948e0a1c8259605c911bfed6f8535453ea1449163fb4ce632187"
+  },
+  "executable_sha256": {
+    "before": "16cb837784e6841635db8b8d38cf90c697bc7836a5e4a5c6db7cb4c7ee3e6691",
+    "after": "d0167186d0082b3ab17869039dcf6c5ace430e536bb5591a6eb7047ecfb26eff"
+  },
+  "scope": "Existing point/scan regression check, saved before and rebuilt after GCC16 Release module executables; alternating CPU-pinned processes after compiler/test jobs completed. Not grouping-set throughput or a PostgreSQL/storage comparison."
+}

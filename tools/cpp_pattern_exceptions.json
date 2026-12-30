@@ -1,0 +1,51 @@
+[
+  {
+    "path": "tests/allocation_probe.cpp",
+    "rule": "c-allocation",
+    "source": "if (auto p = std::malloc(n ? n : 1)) return p;",
+    "count": 1,
+    "reason": "Backing allocator for the instrumented operator new; using a C++ allocating owner here would recursively enter this same operator new."
+  },
+  {
+    "path": "tests/allocation_probe.cpp",
+    "rule": "c-allocation",
+    "source": "void operator delete(void* p) noexcept { std::free(p); }",
+    "count": 1,
+    "reason": "Matching deallocator for malloc/posix_memalign backing the instrumented operators new; C++ delete here would recurse or mismatch the allocation."
+  },
+  {
+    "path": "tests/allocation_probe.cpp",
+    "rule": "c-allocation",
+    "source": "if (posix_memalign(&p, static_cast<std::size_t>(a), n ? n : 1) == 0) return p;",
+    "count": 1,
+    "reason": "Backing allocator for the instrumented aligned operator new; supplies the requested alignment and pairs with free in aligned operator delete."
+  },
+  {
+    "path": "tests/allocation_probe.cpp",
+    "rule": "c-allocation",
+    "source": "void operator delete(void* p, std::align_val_t) noexcept { std::free(p); }",
+    "count": 1,
+    "reason": "Matching deallocator for malloc/posix_memalign backing the instrumented operators new; C++ delete here would recurse or mismatch the allocation."
+  },
+  {
+    "path": "tests/tests.cpp",
+    "rule": "c-allocation",
+    "source": "escaped_allocation = std::calloc(2, 32);",
+    "count": 1,
+    "reason": "Deliberately exercise calloc/realloc/free so the test can prove C allocation escapes are counted; a C++ replacement would stop testing that path."
+  },
+  {
+    "path": "tests/tests.cpp",
+    "rule": "c-allocation",
+    "source": "escaped_allocation = std::realloc(escaped_allocation, 128);",
+    "count": 1,
+    "reason": "Deliberately exercise calloc/realloc/free so the test can prove C allocation escapes are counted; a C++ replacement would stop testing that path."
+  },
+  {
+    "path": "tests/tests.cpp",
+    "rule": "c-allocation",
+    "source": "std::free(escaped_allocation);",
+    "count": 1,
+    "reason": "Deliberately exercise calloc/realloc/free so the test can prove C allocation escapes are counted; a C++ replacement would stop testing that path."
+  }
+]

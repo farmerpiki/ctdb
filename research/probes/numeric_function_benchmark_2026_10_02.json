@@ -1,0 +1,56 @@
+{
+  "cpu": 0,
+  "process_pairs": 5,
+  "rounds_per_process": 9,
+  "units": "nanoseconds/query",
+  "SQL_medians": {
+    "before": {
+      "point": 1.376,
+      "filter_offset_limit": 715.15
+    },
+    "after": {
+      "point": 1.371,
+      "filter_offset_limit": 705.221
+    }
+  },
+  "raw_SQL_samples": {
+    "before": {
+      "point": [
+        1.374,
+        1.423,
+        1.38,
+        1.376,
+        1.369
+      ],
+      "filter_offset_limit": [
+        717.314,
+        715.109,
+        715.15,
+        697.454,
+        715.761
+      ]
+    },
+    "after": {
+      "point": [
+        1.371,
+        1.377,
+        1.376,
+        1.368,
+        1.364
+      ],
+      "filter_offset_limit": [
+        709.674,
+        702.276,
+        714.821,
+        705.221,
+        702.144
+      ]
+    }
+  },
+  "matching_checksum": 16394496000,
+  "executable_sha256": {
+    "before": "f0cc75c1d9218ed9e4d784b50555bfabeacc3c170bbc30fb429e4a7717a4615d",
+    "after": "f0cc75c1d9218ed9e4d784b50555bfabeacc3c170bbc30fb429e4a7717a4615d"
+  },
+  "scope": "Existing read-path regression check, alternating saved pre-change and rebuilt Release/module executables after correctness tests; not new-function throughput or PostgreSQL/storage comparison."
+}

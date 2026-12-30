@@ -1,0 +1,64 @@
+{
+  "cpu": 0,
+  "process_pairs": 7,
+  "rounds_per_process": 9,
+  "units": "nanoseconds/query",
+  "SQL_medians": {
+    "before": {
+      "point": 1.358,
+      "filter_offset_limit": 914.061
+    },
+    "after": {
+      "point": 1.357,
+      "filter_offset_limit": 916.246
+    }
+  },
+  "raw_SQL_samples": {
+    "before": {
+      "point": [
+        1.361,
+        1.36,
+        1.355,
+        1.356,
+        1.358,
+        1.356,
+        1.376
+      ],
+      "filter_offset_limit": [
+        919.787,
+        914.061,
+        914.928,
+        917.604,
+        912.933,
+        913.449,
+        913.078
+      ]
+    },
+    "after": {
+      "point": [
+        1.351,
+        1.353,
+        1.362,
+        1.382,
+        1.357,
+        1.358,
+        1.357
+      ],
+      "filter_offset_limit": [
+        921.869,
+        914.885,
+        916.778,
+        916.502,
+        914.659,
+        915.767,
+        916.246
+      ]
+    }
+  },
+  "matching_checksum": 16394496000,
+  "executable_sha256": {
+    "before": "be623fb45f33a01397c6c18904572ecccc78d1faab5c368160b6fe395db019f7",
+    "after": "be623fb45f33a01397c6c18904572ecccc78d1faab5c368160b6fe395db019f7"
+  },
+  "scope": "Existing point/scan read-path regression check using saved before and final rebuilt after header executables with identical GCC16 -O3 flags. Alternating CPU-pinned processes after compiler/test jobs completed; not new-function throughput or a PostgreSQL/storage comparison."
+}
