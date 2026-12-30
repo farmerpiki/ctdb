@@ -182,7 +182,6 @@ class exact_integer {
 public:
     static constexpr std::size_t decimal_capacity=9*Limbs;
     constexpr exact_integer() noexcept=default;
-    // Copy the active representation only; common values do not copy limb storage.
     constexpr exact_integer(exact_integer const& other) noexcept { *this=other; }
     constexpr exact_integer& operator=(exact_integer const& other) noexcept {
         if(this==&other) return *this;
